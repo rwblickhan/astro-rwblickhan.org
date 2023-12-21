@@ -1,18 +1,11 @@
----
-export interface Props {
-  id: string;
-}
-
-const { id } = Astro.props;
----
-
-<a id={id} href="/search" class="mx-4 lg:mx-12 hidden" aria-label="Search">
+<a href="/search" class="mr-4 lg:mr-12" aria-label="Search">
   <svg
     xmlns="http://www.w3.org/2000/svg"
     fill="none"
     viewBox="0 0 24 24"
     stroke-width="1.5"
     stroke="currentColor"
+    data-slot="icon"
     class="w-6 h-6 lg:w-10 lg:h-10 stroke-white"
   >
     <path
