@@ -1,6 +1,6 @@
 ---
 title: Albums of 2026
-lastUpdatedDate: 2026-11-28
+lastUpdatedDate: 2026-11-29
 ---
 
 1. _Blood on the Tracks_, Bob Dylan
@@ -291,3 +291,4 @@ lastUpdatedDate: 2026-11-28
 [^wingdings]: The album’s _actual_ title is an [unpronounceable glyph](https://www.theverge.com/entertainment/967696/four-tet-wingdings-album-review), as is the alias of Kieran Hebden (aka Four Tet).
 
 [^gelli]: In which Gelli was standing right behind me in the crowd lol
+`⁣`
