@@ -1,6 +1,6 @@
 ---
 title: Films of 2026
-lastUpdatedDate: 2026-11-06
+lastUpdatedDate: 2026-11-29
 ---
 
 ## Movies
@@ -45,6 +45,7 @@ lastUpdatedDate: 2026-11-06
 38. *P1H: A New World Begins* (2020)
 39. *Wildwood* (2026)
 40. 🔁 *World of Tomorrow* (2015)
+41. *The Hunger Games: Sunrise on the Reaping* (2026)
 
 ## TV Shows
 
