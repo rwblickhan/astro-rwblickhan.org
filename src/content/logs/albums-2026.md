@@ -1,6 +1,6 @@
 ---
 title: Albums of 2026
-lastUpdatedDate: 2026-11-24
+lastUpdatedDate: 2026-11-28
 ---
 
 1. _Blood on the Tracks_, Bob Dylan
@@ -267,6 +267,7 @@ lastUpdatedDate: 2026-11-24
 262. _7LLVSION_, Boys Noize
 263. _Imagine_, John Lennon
 264. _Fly_, The Chicks
+265. _Here’s Little Richard_, Little Richard
 
 ## Live Shows
 
@@ -285,6 +286,7 @@ lastUpdatedDate: 2026-11-24
 13. Los Thuthanaka @ Great American Music Hall (10/1)
 14. Madeon w/ Contact Sports @ Bill Graham (10/2)
 15. Paper Straw / Cup Cup @ Polish Club (10/3)
+16. Dylan Brady / Porter Robinson / Ninajirachi @ Club Darc (11/28)
 
 [^wingdings]: The album’s _actual_ title is an [unpronounceable glyph](https://www.theverge.com/entertainment/967696/four-tet-wingdings-album-review), as is the alias of Kieran Hebden (aka Four Tet).
 
