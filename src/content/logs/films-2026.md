@@ -1,6 +1,6 @@
 ---
 title: Films of 2026
-lastUpdatedDate: 2026-11-29
+lastUpdatedDate: 2026-12-01
 ---
 
 ## Movies
@@ -46,6 +46,7 @@ lastUpdatedDate: 2026-11-29
 39. *Wildwood* (2026)
 40. 🔁 *World of Tomorrow* (2015)
 41. *The Hunger Games: Sunrise on the Reaping* (2026)
+42. *The History of Concrete* (2026)
 
 ## TV Shows
 
