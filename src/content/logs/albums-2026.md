@@ -1,6 +1,6 @@
 ---
 title: Albums of 2026
-lastUpdatedDate: 2026-11-29
+lastUpdatedDate: 2026-12-01
 ---
 
 1. _Blood on the Tracks_, Bob Dylan
@@ -268,6 +268,7 @@ lastUpdatedDate: 2026-11-29
 263. _Imagine_, John Lennon
 264. _Fly_, The Chicks
 265. _Here’s Little Richard_, Little Richard
+266. _Empor_, Meute
 
 ## Live Shows
 
