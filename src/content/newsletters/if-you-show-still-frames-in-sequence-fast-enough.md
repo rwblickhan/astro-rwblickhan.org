@@ -1,6 +1,6 @@
 ---
 title: If You Show Still Frames In Sequence Fast Enough (rwblog S6E10)
-lastUpdatedDate: 2026-04-27 04:33:07.736323+00:00
+lastUpdatedDate: 2026-12-02 04:33:07.736323+00:00
 publicationDate: 2023-10-04 04:33:07.736323+00:00
 season: 6
 ---
@@ -37,7 +37,7 @@ Then again, perhaps that isn’t so problematic. After all, I happily talk about
 
 I recently came back from a two-week trip to Melbourne, so I wrote about some [Strange Things About Melbourne](/essays/strange-things-about-melbourne/) that I noticed.
 
-I also started an evergreen list of [Small Things To Make Life Better](/misc/small-things/), which I hope to expand over time. You may remember some of the items from my gift list at the beginning of the year ([“You Might Not Think You Need A Milk Frother… (rwblog S6E1)”](https://buttondown.email/rwblickhan/archive/you-might-not-think-you-need-a-milk-frother/)).
+I also started an evergreen list of [Small Things To Make Life Better](/evergreen/bliss-list/), which I hope to expand over time. You may remember some of the items from my gift list at the beginning of the year ([“You Might Not Think You Need A Milk Frother… (rwblog S6E1)”](https://buttondown.email/rwblickhan/archive/you-might-not-think-you-need-a-milk-frother/)).
 
 I also rewrote my search page, again. I switched to [Pagefind](https://pagefind.app), which is a recently-released fast full-text search running entirely on the client side. I like the results, but I need to mess around with the UI, especially in dark mode.
 
