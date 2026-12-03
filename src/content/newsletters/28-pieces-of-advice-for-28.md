@@ -1,6 +1,6 @@
 ---
 title: 28 Pieces of Advice for 28 (rwblog S6E18)
-lastUpdatedDate: 2026-03-25
+lastUpdatedDate: 2026-12-02
 publicationDate: 2024-02-05
 season: 6
 ---
@@ -21,7 +21,7 @@ Apologies if this is a duplicate — Buttondown ate the formatting on the origin
 6. **If you don’t enjoy a book, stop reading!** Forcing yourself to finish a book you don’t like will simply kill your motivation to read at all. I have related tips in [“How to Read a Lot”](/essays/reading-lots/).
 7. **Time your tea steeps.** Tea steeping time is critically important to taste, so it’s worth timing precisely. If you don’t steep long enough, there won’t be any flavor; if you steep too long, even by a minute or two, it will get bitter. Most green and black teas benefit from 3-5 minutes of steeping; that’s especially important for a black tea you’re hoping to cut with milk.
 8. **If you’re having headaches, you might be dehydrated.** I used to get a lot of headaches of various kinds. Last year, I started drinking a lot more water, and most of my headaches went away. The most well-hydrated people I know never get headaches.
-9. **Buy a [saltcellar](/misc/small-things/#saltcellar) and [pepper mill](/misc/small-things/#peugeot-pepper-mill).** The saltcellar, filled with [kosher salt](https://www.seriouseats.com/ask-the-food-lab-do-i-need-to-use-kosher-salt?hid=c099a47fc91921280f3d30a14050314f684e5a1e&did=8802779-20230412&lctg=c099a47fc91921280f3d30a14050314f684e5a1e), will enable you to hand-sprinkle an appropriate amount of salt on your food, which is [half of good cooking](https://www.atvbt.com/80-20-cooking/). The pepper mill, filled with unground black peppercorns, will make a subtle, but noticeable, difference in taste.
+9. **Buy a saltcellar and pepper mill.** The saltcellar, filled with [kosher salt](https://www.seriouseats.com/ask-the-food-lab-do-i-need-to-use-kosher-salt?hid=c099a47fc91921280f3d30a14050314f684e5a1e&did=8802779-20230412&lctg=c099a47fc91921280f3d30a14050314f684e5a1e), will enable you to hand-sprinkle an appropriate amount of salt on your food, which is [half of good cooking](https://www.atvbt.com/80-20-cooking/). The pepper mill, filled with unground black peppercorns, will make a subtle, but noticeable, difference in taste.
 10. **Always lock your bike securely.** Use a strong U-lock with an additional rope or lock around the wheels. Double-check that it’s actually attached to the rack or pole you’ve attached it to.
 11. **Renter’s insurance covers theft outside the home.** If you live in an apartment in a major metropolitan area, your landlord likely made you buy renter’s insurance to cover the property. Most renter’s insurance policies also cover theft, _even away from home_. That’s useful if, for instance, you didn’t follow advice number 10 and your bike got stolen while you were out and about 🙂
 12. **Setting [yearly goals](/essays/yearly-goals/) is a useful way to explore what you are and aren’t interested in.** I like to check in on my goals once a month and adjust my habits if any goals are off track — or simply decide to change my focus for the year, if I’ve learned I really don’t like something I set a goal around.
