@@ -1,0 +1,33 @@
+---
+title: BLISS List
+description: These are a few of my favorite things
+lastUpdatedDate: 2026-12-02
+---
+
+Inspired by Blackbird Spyplane’s iconic [B.L.I.S.S List](https://www.blackbirdspyplane.com/p/beautiful-life-improving-spyplane-staples-guide)[^bliss], here are things I love that I can enthusiastically recommend.
+
+## Kitchen
+
+- Kamenoko tawashi scrub brushes: As made famous by [_The Tatami Galaxy_](https://en.wikipedia.org/wiki/The_Tatami_Galaxy), although they’re apparently not [all that popular](https://web.archive.org/web/20210107140253/https://catapult.co/stories/katie-okamoto-kamenoko-tawashi-turtle-brush-japanese-family) in their native Japan. No matter; a [$9 tawashi](https://amazon.com/dp/B00149GZLE) will last months and works much better than an icky sponge.
+- Box grater: Sometimes you just really need to turn a dozen potatoes into hashbrowns. For that you want [Cuisipro’s box grater](https://www.cuisiprousa.com/products/cuisipro-silver-stainless-steel-4-sided-box-grater-9-5-746850) with Patented Surface Glide Technology™️, which sounds silly but really does work.
+- Olive oil: I am a lover of Robin Sloan’s pricey-but-worth-it [Fat Gold](https://fat.gold/), but when I don’t have a tin around, [Séka Hills](https://www.sekahills.com/) is the best value-for-money olive oil I can find in Whole Foods.
+- Hot sauce: I have tried many great hot sauces over the years. But I _always_ return, eventually, to my beloved [Crystal Louisiana’s Pure Hot Sauce](https://crystalhotsauce.com/), a perfect blend of pepper-y heat and vinegar-y acid.
+- Coffee:
+  - [“Soup”](https://espressoaf.com/guides/orb_soup.html) is more-or-less the best way to make coffee right now, combining the punchiness of espresso with the clarity of a pourover. The [easiest way to make soup](https://youtu.be/_GeFEwNfLZg) is in [OXO’s Rapid Brewer](https://www.oxo.com/rapid-brewer.html), their cheap, easy-to-clean Aeropress competitor, no espresso machine needed.
+  - You can’t get cafe-quality microfoam for your lattes without a (loud, expensive, annoying-to-clean) steam wand, but you _can_ get pretty close with the [Nanofoamer](https://subminimal.com/products/nanofoamer), which is basically just a handheld milk frother with a mesh screen.
+
+## Office
+
+- Mechanical keyboard: I once went down a deep rabbit hole comparing mechanical keyboards — you know something’s gone wrong when you’re watching sound-test videos of keyswitches — but, eventually, I landed on the [NuPhy Air75 V3](https://nuphy.com/products/nuphy-air75-v3?variant=42579051315309), which may not be the _best_ mechanical keyboard ever made, but perfectly fit my requirements (low-profile, wireless, macOS-compatible, 75-key layout).
+
+## Apparel
+
+- Socks: [Darn Tough](https://darntough.com/) are the socks you should wear — mostly Merino wool, practically indestructible, and covered by a lifetime warranty that they’re downright eager to respect.
+- Slippers: [Haflinger](https://us.haflinger.com/) were recommended by my podiatrist, who swore up and down that she doesn’t get kickbacks; sure enough, they’re extremely cozy and comfortable. I have read anecdotal reports that Haflinger slippers tend to fall apart, but mine are still in great shape after two years of daily use.
+- Bag: Peak Design’s [6L City Crescent](https://www.peakdesign.com/products/city-crescent?Size=6L&Color=Black) is the best bag I’ve ever owned. It’s the perfect size — large enough to actually fit things like a water bottle, small enough that it doesn’t feel hefty. The outer shell is made of a nice rain-resistant nylon. It has a bunch of neat features, like the hanging hook (the hook!!). And, best of all, it doesn’t like [incredibly dorky like a backpack](https://rwblickhan.org/newsletters/are-backpacks-just-inherently-dorky/). It’s a bit pricey, but given I use it daily, it’s well worth it.
+
+## Board Games
+
+- [Coup](https://boardgamegeek.com/boardgame/131357/coup) and [Skull](https://boardgamegeek.com/boardgame/92415/skull) are the perfect travel games — easy-to-teach bluffing games that are little more than a deck of cards and some tokens.
+
+[^bliss]: Where, in true Blackbird Spyplane fashion, B.L.I.S.S. stands for “Beautiful Life-Improving Spyplane Staples”.
