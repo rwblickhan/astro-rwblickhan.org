@@ -271,6 +271,7 @@ lastUpdatedDate: 2026-12-02
 266. _Empor_, Meute
 267. _Patsy Cline’s Greatest Hits_, Patsy Cline
 268. _ANTI_, Rihanna
+269. _Damn the Torpedoes_, Tom Petty & The Heartbreakers
 
 ## Live Shows
 
