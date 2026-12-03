@@ -25,6 +25,7 @@ Inspired by Blackbird Spyplane’s iconic [B.L.I.S.S List](https://www.blackbird
 - Socks: [Darn Tough](https://darntough.com/) are the socks you should wear — mostly Merino wool, practically indestructible, and covered by a lifetime warranty that they’re downright eager to respect.
 - Slippers: [Haflinger](https://us.haflinger.com/) were recommended by my podiatrist, who swore up and down that she doesn’t get kickbacks; sure enough, they’re extremely cozy and comfortable. I have read anecdotal reports that Haflinger slippers tend to fall apart, but mine are still in great shape after two years of daily use.
 - Bag: Peak Design’s [6L City Crescent](https://www.peakdesign.com/products/city-crescent?Size=6L&Color=Black) is the best bag I’ve ever owned. It’s the perfect size — large enough to actually fit things like a water bottle, small enough that it doesn’t feel hefty. The outer shell is made of a nice rain-resistant nylon. It has a bunch of neat features, like the hanging hook (the hook!!). And, best of all, it doesn’t like [incredibly dorky like a backpack](https://rwblickhan.org/newsletters/are-backpacks-just-inherently-dorky/). It’s a bit pricey, but given I use it daily, it’s well worth it.
+- Earplugs: Due to my lifelong tinnitus, I’m religious about hearing safety, so I keep a pair of [Loop Switch](https://us.loopearplugs.com/products/switch) on my keychain at all times. They’re perfect for concerts _and_ loud parties, with the ability to switch how much dampening the earplugs provide on the go.
 
 ## Board Games
 
