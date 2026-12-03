@@ -33,6 +33,6 @@ Inspired by Blackbird Spyplane’s iconic [B.L.I.S.S List](https://www.blackbird
 
 ## Board Games
 
-- [Coup](https://boardgamegeek.com/boardgame/131357/coup) and [Skull](https://boardgamegeek.com/boardgame/92415/skull) are the perfect travel games — easy-to-teach bluffing games that are little more than a deck of cards and some tokens.
+- [Coup](https://boardgamegeek.com/boardgame/131357/coup) and [Skull](https://boardgamegeek.com/boardgame/92415/skull) are perfect for travel — easy-to-teach bluffing games that are little more than a deck of cards and some tokens.
 
 [^bliss]: Where, in true Blackbird Spyplane fashion, B.L.I.S.S. stands for “Beautiful Life-Improving Spyplane Staples”.
