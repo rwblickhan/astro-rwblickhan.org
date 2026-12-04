@@ -1,6 +1,6 @@
 ---
 title: Albums of 2026
-lastUpdatedDate: 2026-12-02
+lastUpdatedDate: 2026-12-03
 ---
 
 1. _Blood on the Tracks_, Bob Dylan
@@ -272,6 +272,7 @@ lastUpdatedDate: 2026-12-02
 267. _Patsy Cline’s Greatest Hits_, Patsy Cline
 268. _ANTI_, Rihanna
 269. _Damn the Torpedoes_, Tom Petty & The Heartbreakers
+270. _Little Earthquakes_, Tori Amos
 
 ## Live Shows
 
