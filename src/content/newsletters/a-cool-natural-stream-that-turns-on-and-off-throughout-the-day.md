@@ -1,6 +1,6 @@
 ---
 title: A Cool Natural Stream That Turns On and Off Throughout the Day (AD S4E6)
-lastUpdatedDate: 2026-04-26 04:40:11.565124+00:00
+lastUpdatedDate: 2026-12-06 04:40:11.565124+00:00
 publicationDate: 2021-04-19 04:40:11.565124+00:00
 season: 4
 ---
@@ -23,4 +23,4 @@ In other personal news, I managed to get shot #1 this week, so short #2 is booke
 
 Head scratches, that’s what. (He’s much happier with head scratches than he looks in the photo.)
 
-![Rooibos getting head scratches](../../assets/newsletters/rooibos_pets.png)
+![Rooibos getting head scratches](../../assets/newsletters/rooibos_pets.jpg)

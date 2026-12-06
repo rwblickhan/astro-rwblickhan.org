@@ -1,6 +1,6 @@
 ---
 title: There’s Probably a Metaphor for Business Leadership or Scientific Research in Here (rwblog S6E8)
-lastUpdatedDate: 2026-04-27 06:07:58.892888+00:00
+lastUpdatedDate: 2026-12-06 06:07:58.892888+00:00
 publicationDate: 2023-07-29 06:07:58.892888+00:00
 season: 6
 ---
@@ -21,7 +21,7 @@ What was especially interesting is that, in iCalendar, if you add an address, yo
 
 Anyway: what other “types” of thinking might be out there, powered by tools? Spreadsheetically thinking, perhaps?
 
-![de Young Museum](../../assets/newsletters/de_young_museum.png)
+![de Young Museum](../../assets/newsletters/de_young_museum.jpg)
 
 ## Agelasty
 
@@ -53,6 +53,6 @@ There’s probably a metaphor for business leadership or scientific research in 
 
 I think the subheadline says it all, right? You deserve a Rooibos picture.
 
-![Rooibos walking around Mission Bay](../../assets/newsletters/rooibos_walking.png)
+![Rooibos walking around Mission Bay](../../assets/newsletters/rooibos_walking.jpg)
 
 [^1]: Album of the year??

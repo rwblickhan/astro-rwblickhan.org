@@ -1,6 +1,6 @@
 ---
 title: Suffused with a Deep Sense of Nostalgia for the Past (AD S2E2)
-lastUpdatedDate: 2024-07-17 05:14:46.673399+00:00
+lastUpdatedDate: 2026-12-06 05:14:46.673399+00:00
 publicationDate: 2020-07-20 05:14:46.673399+00:00
 season: 2
 ---
@@ -63,7 +63,7 @@ And one last note: doesn’t the long fall of the Ming Dynasty just call out for
 
 And I think that’s enough for tonight! Good night!
 
-![Rooibos sleeping on a chair](../../assets/newsletters/rooibos_chair.png )
+![Rooibos sleeping on a chair](../../assets/newsletters/rooibos_chair.jpg )
 
 [^1]: Make sure to check out the bottom of the newsletter for a Rooibos update. Up there ^
 

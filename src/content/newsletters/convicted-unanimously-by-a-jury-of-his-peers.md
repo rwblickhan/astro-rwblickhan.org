@@ -1,6 +1,6 @@
 ---
 title: Convicted Unanimously by a Jury of His Peers
-lastUpdatedDate: 2026-04-26 02:11:58.758246+00:00
+lastUpdatedDate: 2026-12-06 02:11:58.758246+00:00
 publicationDate: 2020-04-13 02:11:58.758246+00:00
 season: 1
 ---
@@ -39,7 +39,7 @@ I don't know how I found it, but I've been hung up on this folk album, _Folkesan
 
 ## The Rooibos Corner
 
-![Rooibos sitting on his blanket](../../assets/newsletters/rooibos_blanket.png)
+![Rooibos sitting on his blanket](../../assets/newsletters/rooibos_blanket.jpg)
 
 He's not usually _this_ photogenic.
 

@@ -1,7 +1,17 @@
-amends "package://github.com/jdx/hk/releases/download/v1.45.0/hk@1.45.0#/Config.pkl"
-import "package://github.com/jdx/hk/releases/download/v1.45.0/hk@1.45.0#/Builtins.pkl"
+amends "package://github.com/jdx/hk/releases/download/v2.8.0/hk@2.8.0#/Config.pkl"
+import "package://github.com/jdx/hk/releases/download/v2.8.0/hk@2.8.0#/Builtins.pkl"
+
+// Resizes and recompresses oversized source images (see scripts/optimize-images.mjs).
+// Day to day this is handled by `jj fix`; this step catches anything that slips through.
+local images: Step = new {
+    glob = List("src/assets/**/*.jpg", "src/assets/**/*.jpeg", "src/assets/**/*.png", "src/assets/**/*.webp")
+    check = "node scripts/optimize-images.mjs --check {{ files }}"
+    fix = "node scripts/optimize-images.mjs {{ files }}"
+    allow_binary = true
+}
 
 local linters = new Mapping<String, Step> {
+    ["images"] = images
     ["astro"] = Builtins.astro
     ["lychee"] = Builtins.lychee
     ["markdownlint"] = Builtins.markdown_lint

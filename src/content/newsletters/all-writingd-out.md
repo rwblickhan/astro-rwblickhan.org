@@ -1,6 +1,6 @@
 ---
 title: All Writing’d Out (AD S4E7)
-lastUpdatedDate: 2026-04-26 00:02:31.178204+00:00
+lastUpdatedDate: 2026-12-06 00:02:31.178204+00:00
 publicationDate: 2021-04-26 00:02:31.178204+00:00
 season: 4
 ---
@@ -19,4 +19,4 @@ Unfortunately I am all writing’d out so this is more of a “yes, I’m still 
 
 Still a sleepy pup.
 
-![Rooibos sleeping](../../assets/newsletters/rooibos_sleeping2.png)
+![Rooibos sleeping](../../assets/newsletters/rooibos_sleeping2.jpg)

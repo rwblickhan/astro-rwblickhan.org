@@ -29,6 +29,10 @@ export default defineConfig({
   integrations: [pagefind(), sitemap()],
   cacheDir: process.env.ASTRO_CACHE_DIR ?? path.join(workspaceRoot(), "cache"),
   image: {
+    service: {
+      entrypoint: "./src/image-service.js",
+      config: { webp: { quality: 80 } },
+    },
     responsiveStyles: true,
     layout: "constrained",
     breakpoints: [640, 1080, 1280, 1920],
