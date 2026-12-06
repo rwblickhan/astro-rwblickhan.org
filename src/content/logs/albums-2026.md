@@ -1,6 +1,6 @@
 ---
 title: Albums of 2026
-lastUpdatedDate: 2026-12-03
+lastUpdatedDate: 2026-12-06
 ---
 
 1. _Blood on the Tracks_, Bob Dylan
@@ -273,6 +273,9 @@ lastUpdatedDate: 2026-12-03
 268. _ANTI_, Rihanna
 269. _Damn the Torpedoes_, Tom Petty & The Heartbreakers
 270. _Little Earthquakes_, Tori Amos
+271. _Deep Meridian EP_, Jamaica Suk
+272. _Whispers_, Jamaica Suk
+273. _wor$t man in america_, Slayyyter
 
 ## Live Shows
 
