@@ -1,9 +1,10 @@
 ---
 import type { MarkdownHeading } from "astro";
-import MailIcon from "../components/MailIcon.astro";
+import PostFooter from "../components/PostFooter.astro";
 import FormattedDate from "../components/FormattedDate.astro";
 import type { Collection } from "../content.config.ts";
 import BaseLayout from "./BaseLayout.astro";
+import type { Neighbors } from "../utils/neighbors";
 
 export interface Props {
   title: string;
@@ -14,6 +15,7 @@ export interface Props {
   parentCollection?: Collection;
   floatImages?: boolean;
   headings?: MarkdownHeading[];
+  neighbors?: Neighbors;
 }
 
 const {
@@ -25,6 +27,7 @@ const {
   parentCollection,
   floatImages = false,
   headings,
+  neighbors,
 } = Astro.props;
 ---
 
@@ -63,36 +66,16 @@ const {
   <div class:list={[{ "float-images": floatImages }]}>
     <slot />
   </div>
-  {
-    includeResponseLink && (
-      <a
-        href={`mailto:reply@rwblickhan.org?subject=${encodeURIComponent("Reply to " + title)}`}
-      >
-        <MailIcon />
-        Reply by email!
-      </a>
-    )
-  }
+  <PostFooter
+    title={title}
+    parentCollection={parentCollection}
+    neighbors={neighbors}
+    includeResponseLink={includeResponseLink}
+  />
 </BaseLayout>
 
 <style>
-  a {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 0.5rem;
-    margin-inline: auto;
-    width: fit-content;
-    border: 1px solid var(--text);
-    border-radius: 8px;
-    padding: 0.5rem;
-  }
-
-  a:hover {
-    border-color: var(--primary);
-  }
-
-  p {
+  hgroup p {
     text-align: center;
   }
 </style>

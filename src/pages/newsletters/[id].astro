@@ -1,21 +1,22 @@
 ---
-import { type CollectionEntry, getCollection, render } from "astro:content";
+import { type CollectionEntry, render } from "astro:content";
 import ContentLayout from "../../layouts/ContentLayout.astro";
+import { getPathsWithNeighbors, type Neighbors } from "../../utils/neighbors";
 
-export async function getStaticPaths() {
-  const posts = await getCollection("newsletters");
-  return posts.map((post) => ({
-    params: { id: post.id },
-    props: post,
-    cacheKey: post.digest,
-  }));
+export function getStaticPaths() {
+  return getPathsWithNeighbors("newsletters");
 }
-type Props = CollectionEntry<"newsletters">;
+type Props = { post: CollectionEntry<"newsletters">; neighbors: Neighbors };
 
-const post = Astro.props;
+const { post, neighbors } = Astro.props;
 const { Content, headings } = await render(post);
 ---
 
-<ContentLayout parentCollection="newsletters" headings={headings} {...post.data}>
+<ContentLayout
+  parentCollection="newsletters"
+  headings={headings}
+  neighbors={neighbors}
+  {...post.data}
+>
   <Content />
 </ContentLayout>

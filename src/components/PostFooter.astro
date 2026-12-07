@@ -1,0 +1,162 @@
+---
+import MailIcon from "./MailIcon.astro";
+import Email from "./Email.astro";
+import type { Collection } from "../content.config";
+import { collectionMetadataMap } from "../consts";
+import type { Neighbors } from "../utils/neighbors";
+
+export interface Props {
+  title: string;
+  parentCollection?: Collection;
+  neighbors?: Neighbors;
+  includeResponseLink?: boolean;
+}
+
+const {
+  title,
+  parentCollection,
+  neighbors,
+  includeResponseLink = true,
+} = Astro.props;
+
+const metadata =
+  parentCollection && collectionMetadataMap.get(parentCollection);
+const isNewsletter = parentCollection === "newsletters";
+// Logs step through years of one log type; everything else uses plain labels.
+const [prevLabel, nextLabel] =
+  parentCollection === "logs"
+    ? ["Previous year", "Next year"]
+    : ["Previous", "Next"];
+---
+
+<footer class="post-footer" data-pagefind-ignore>
+  {
+    includeResponseLink && (
+      <a
+        class="reply"
+        href={`mailto:reply@rwblickhan.org?subject=${encodeURIComponent("Reply to " + title)}`}
+      >
+        <MailIcon />
+        Reply by email!
+      </a>
+    )
+  }
+
+  {
+    isNewsletter && (
+      <section class="subscribe" aria-labelledby="subscribe-heading">
+        <p id="subscribe-heading">
+          Enjoyed this? Get the next issue in your inbox, or follow along via{" "}
+          <a href="/rss.xml">RSS</a>.
+        </p>
+        <Email />
+      </section>
+    )
+  }
+
+  {
+    (neighbors?.prev || neighbors?.next) && (
+      <nav class="pager" aria-label={`More ${metadata?.title ?? "posts"}`}>
+        {neighbors.prev && (
+          <a class="prev" href={neighbors.prev.href} rel="prev">
+            <span class="label">← {prevLabel}</span>
+            <span class="title">{neighbors.prev.title}</span>
+          </a>
+        )}
+        {neighbors.next && (
+          <a class="next" href={neighbors.next.href} rel="next">
+            <span class="label">{nextLabel} →</span>
+            <span class="title">{neighbors.next.title}</span>
+          </a>
+        )}
+      </nav>
+    )
+  }
+
+  {
+    metadata && (
+      <p class="back">
+        <a href={metadata.slug}>All {metadata.title.toLowerCase()}</a> ·{" "}
+        <a href="/">Home</a>
+      </p>
+    )
+  }
+</footer>
+
+<style>
+  .post-footer {
+    clear: both;
+    margin-block-start: 3rem;
+    padding-block-start: 1.5rem;
+    border-top: 1px solid var(--text);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .reply {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-inline: auto;
+    width: fit-content;
+    border: 1px solid var(--text);
+    border-radius: 8px;
+    padding: 0.5rem;
+
+    &:hover {
+      border-color: var(--primary);
+    }
+  }
+
+  .subscribe p {
+    margin-block: 0 0.5rem;
+    text-align: center;
+  }
+
+  .pager {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+
+    a {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      padding: 1rem;
+      border: 1px solid var(--text);
+      border-radius: 0.5rem;
+      text-decoration: none;
+
+      &:hover {
+        border-color: var(--primary);
+      }
+    }
+
+    .label {
+      font-size: 0.85rem;
+    }
+
+    .title {
+      font-weight: bold;
+      text-wrap: balance;
+    }
+
+    .next {
+      text-align: right;
+      /* Stay in the right column even when there's no "previous" link */
+      grid-column: -2;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .pager {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .back {
+    margin: 0;
+    text-align: center;
+  }
+</style>

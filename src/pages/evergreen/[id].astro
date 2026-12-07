@@ -2,6 +2,8 @@
 import { type CollectionEntry, getCollection, render } from "astro:content";
 import ContentLayout from "../../layouts/ContentLayout.astro";
 
+// Evergreen pages aren't a sequence, so they get no previous/next links;
+// the post footer still links back to the Evergreen index.
 export async function getStaticPaths() {
   const posts = await getCollection("evergreen");
   return posts.map((post) => ({
