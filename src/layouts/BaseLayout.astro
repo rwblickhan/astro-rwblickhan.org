@@ -6,7 +6,6 @@ import PagefindSearch from "astro-pagefind/components/Search";
 import "@fontsource-variable/atkinson-hyperlegible-mono/wght.css";
 import "../styles/index.css";
 import type { MarkdownHeading } from "astro";
-import { SITE_SECTIONS } from "../consts";
 
 // export interface Props {
 //   title: string;
@@ -57,12 +56,6 @@ const {
           uiOptions={{ showSubResults: true, showImages: false }}
         />
       </div>
-    </dialog>
-    <dialog id="map-modal">
-      <select id="map-input" autofocus aria-label="Go to category">
-        <option value="" disabled selected>Go to…</option>
-        {SITE_SECTIONS.map((s) => <option value={s.href}>{s.title}</option>)}
-      </select>
     </dialog>
     {
       headings && headings.length > 0 && (
@@ -115,38 +108,6 @@ const {
 
   #search-modal::backdrop {
     background: rgba(0, 0, 0, 0.5);
-  }
-
-  #map-modal {
-    width: min(90vw, 32rem);
-    max-height: 80vh;
-    overflow-y: auto;
-    border: none;
-    border-radius: 0.5rem;
-    padding: 1.5rem;
-    background: var(--background);
-    color: var(--text);
-    position: fixed;
-    top: 10vh;
-    left: 50%;
-    translate: -50% 0;
-    margin: 0;
-  }
-
-  #map-modal::backdrop {
-    background: rgba(0, 0, 0, 0.5);
-  }
-
-  #map-input {
-    width: 100%;
-    font-size: 1rem;
-    padding: 0.5rem;
-    border: 1px solid var(--text);
-    border-radius: 0.25rem;
-    background: var(--background);
-    color: var(--text);
-    box-sizing: border-box;
-    cursor: pointer;
   }
 
   #toc-modal {
@@ -222,34 +183,14 @@ const {
 
 <script>
   const modal = document.getElementById("search-modal") as HTMLDialogElement;
-  const mapModal = document.getElementById("map-modal") as HTMLDialogElement;
   document.addEventListener("keydown", (e) => {
     if ((e.metaKey || e.ctrlKey) && e.key === "k") {
       e.preventDefault();
       modal?.open ? modal.close() : modal?.showModal();
     }
-    if ((e.metaKey || e.ctrlKey) && e.key === "o") {
-      e.preventDefault();
-      mapModal?.open ? mapModal.close() : mapModal?.showModal();
-    }
   });
 
-  const mapInput = document.getElementById("map-input") as HTMLSelectElement;
-  mapInput?.addEventListener("change", () => {
-    const route = mapInput.value;
-    if (route) {
-      mapModal?.close();
-      window.location.href = route;
-    }
-  });
-  mapModal?.addEventListener("toggle", (e) => {
-    if ((e as ToggleEvent).newState === "open") {
-      mapInput?.focus();
-      mapInput.value = "";
-      mapInput?.showPicker();
-    }
-  });
-  for (const dialog of [modal, mapModal]) {
+  for (const dialog of [modal]) {
     dialog?.addEventListener("click", (e) => {
       if (e.target === dialog) dialog.close();
     });

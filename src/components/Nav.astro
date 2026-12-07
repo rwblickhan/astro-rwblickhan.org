@@ -1,30 +1,51 @@
 ---
 import SearchNavIcon from "./SearchNavIcon.astro";
-import MapNavIcon from "./MapNavIcon.astro";
 import SubscribeNavIcon from "./SubscribeNavIcon.astro";
 import ColorPicker from "./ColorPicker.astro";
+import { SITE_SECTIONS } from "../consts";
+
+const path = Astro.url.pathname.replace(/\/$/, "");
+// "page" on the section index itself, "true" when inside that section
+const current = (href: string) =>
+  path === href ? "page" : path.startsWith(href + "/") ? "true" : undefined;
 ---
 
-<nav id="header">
+<header id="header">
   <div class="title">
     <span aria-hidden="true">λ</span>
     <a href="/">rwblickhan.org</a>
   </div>
+  <nav class="sections" aria-label="Site sections">
+    <ul>
+      {
+        SITE_SECTIONS.map((s) => (
+          <li>
+            <a href={s.href} aria-current={current(s.href)}>
+              {s.title}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
   <div class="header-icons">
     <SubscribeNavIcon />
     <SearchNavIcon />
-    <MapNavIcon />
     <ColorPicker />
   </div>
-</nav>
+</header>
 
 <style is:global>
-  nav#header {
-    display: flex;
-    margin: 1rem 1rem 0 1rem;
-    flex-direction: row;
+  header#header {
+    display: grid;
+    grid-template-areas:
+      "title icons"
+      "sections sections";
+    grid-template-columns: 1fr auto;
     align-items: center;
-    justify-content: space-between;
+    row-gap: 0.5rem;
+    column-gap: 1rem;
+    margin: 1rem 1rem 0 1rem;
     font-size: 1.3rem;
 
     a {
@@ -38,6 +59,7 @@ import ColorPicker from "./ColorPicker.astro";
   }
 
   .title {
+    grid-area: title;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -45,12 +67,67 @@ import ColorPicker from "./ColorPicker.astro";
   }
 
   .header-icons {
+    grid-area: icons;
     display: flex;
     flex-direction: row;
+    align-items: center;
     gap: 0.5rem;
   }
 
+  header#header nav.sections {
+    grid-area: sections;
+    font-size: 0.85rem;
+
+    /* Inline layout (not flex) so text-wrap: balance can even out the
+       lines when the links wrap on narrow screens. */
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      text-align: center;
+      text-wrap: balance;
+      line-height: normal;
+    }
+
+    li {
+      display: inline-block;
+      white-space: nowrap;
+      margin: 0 0.625rem;
+    }
+
+    a {
+      /* Comfortable tap target without visually bloating the row */
+      display: inline-block;
+      padding-block: 0.25rem;
+      text-decoration-color: var(--primary);
+      text-underline-offset: 0.3em;
+      text-decoration-thickness: 2px;
+    }
+
+    a[aria-current] {
+      text-decoration-line: underline;
+    }
+  }
+
+  /* Mobile: sections become a bordered strip under the title row */
+  @media (max-width: 1023px) {
+    header#header nav.sections {
+      border-block: 1px solid color-mix(in srgb, var(--text) 20%, transparent);
+      padding-block: 0.25rem;
+    }
+  }
+
+  /* Desktop: everything on one line */
   @media (min-width: 1024px) {
+    header#header {
+      grid-template-areas: "title sections icons";
+      grid-template-columns: auto 1fr auto;
+    }
+
+    nav.sections ul {
+      justify-content: center;
+    }
+
     .header-icons {
       gap: 0.75rem;
     }
