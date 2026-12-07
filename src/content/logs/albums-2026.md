@@ -1,6 +1,6 @@
 ---
 title: Albums of 2026
-lastUpdatedDate: 2026-12-14
+lastUpdatedDate: 2026-12-16
 ---
 
 1. _Blood on the Tracks_, Bob Dylan
@@ -278,6 +278,7 @@ lastUpdatedDate: 2026-12-14
 273. _wor$t man in america_, Slayyyter
 274. _Trans-Europe Express_, Kraftwerk
 275. _Criminal Minded_, Boogie Down Productions
+276. _One Night Stand! Live at the Harlem Square Club_, Sam Cooke
 
 ## Live Shows
 
