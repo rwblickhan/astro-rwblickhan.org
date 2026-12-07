@@ -18,7 +18,7 @@ alias = 'b'
 run = 'pnpm run build'
 
 [tasks.clean]
-run = 'rm -rf _dist/*'
+run = 'rm -rf dist/*'
 
 [tasks.sync]
 alias = 's'
