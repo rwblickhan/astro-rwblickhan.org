@@ -53,9 +53,9 @@
 
   html {
     /* Prevent font size inflation */
-    -moz-text-size-adjust: none;
-    -webkit-text-size-adjust: none;
-    text-size-adjust: none;
+    -moz-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
   }
 
   * {
@@ -115,16 +115,50 @@ html {
   /* Transitional from https://modernfontstacks.com */
   font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, serif;
   font-weight: normal;
-  font-size: 17px;
+  /* Percentages respect the reader's browser font-size setting (17px / 20px at the 16px default) */
+  font-size: 106.25%;
 }
 
 *:focus-visible {
   outline-color: var(--primary);
 }
 
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 100;
+  padding: 0.5rem 1rem;
+  background: var(--background);
+  color: var(--text);
+  border: 2px solid var(--primary);
+  border-radius: 0.25rem;
+  translate: 0 -200%;
+
+  &:focus-visible {
+    translate: 0 0;
+  }
+}
+
+main:focus {
+  outline: none;
+}
+
 @media (min-width: 768px) {
   html {
-    font-size: 20px;
+    font-size: 125%;
   }
 }
 
@@ -368,6 +402,23 @@ a:hover {
       border-left: 4px solid var(--callout-primary);
       background-color: var(--callout-background);
       border-radius: 0 0.5rem 0.5rem 0;
+    }
+
+    /* Keep the checkbox in the accessibility tree and keyboard-focusable */
+    .sidenote-toggle-checkbox {
+      display: inline;
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      opacity: 0;
+    }
+
+    .sidenote-wrapper:has(.sidenote-toggle-checkbox:focus-visible) .sidenote-toggle {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
     }
 
     .sidenote-toggle-checkbox:checked + span.sidenote {

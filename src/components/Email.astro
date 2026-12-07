@@ -6,12 +6,15 @@
     window.open('https://buttondown.email/rwblickhan', 'popupwindow')
     "
 >
+  <label for="bd-email" class="visually-hidden">Email address</label>
   <input
     type="email"
     name="email"
     id="bd-email"
     placeholder="Enter your email"
     class="bd-email"
+    autocomplete="email"
+    required
   />
   <input type="submit" value="Subscribe" class="bd-submit" />
 </form>

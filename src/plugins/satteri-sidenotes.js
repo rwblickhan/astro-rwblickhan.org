@@ -101,6 +101,7 @@ export const satteriSidenotes = () => {
                   type: "checkbox",
                   id: sidenoteId,
                   className: ["sidenote-toggle-checkbox"],
+                  ariaLabel: `Show sidenote ${displayNum}`,
                 },
                 children: [],
               },

@@ -34,8 +34,9 @@ const {
     publicationDate={publicationDate}
   />
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <Nav parentCollection={parentCollection} />
-    <main>
+    <main id="main" tabindex="-1">
       {
         shouldIndex ? (
           <article class={width} data-pagefind-body>
