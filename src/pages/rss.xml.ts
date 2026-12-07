@@ -14,7 +14,7 @@ const images = import.meta.glob<{ default: ImageMetadata }>(
 const MAX_FEED_IMAGE_WIDTH = 1280;
 
 async function renderForFeed(body: string, site: URL) {
-  let { html } = await markdownToHtml(body, { features: { math: false } });
+  let { html } = markdownToHtml(body, { features: { math: false } });
   const sources = new Set(
     [...html.matchAll(/<img src="((?:\.\.\/+)+assets\/[^"]+)"/g)].map((match) => match[1]),
   );
@@ -56,14 +56,23 @@ export async function GET(context: APIContext) {
         console.log(`Skipping ${post.id} because it has no body`);
         continue;
       }
+      // Prefer the original publication date so edits to old posts don't
+      // resurface them at the top of feed readers.
+      const pubDate =
+        "publicationDate" in post.data
+          ? post.data.publicationDate
+          : post.data.lastUpdatedDate;
       items.push({
         title: post.data.title,
-        pubDate: post.data.lastUpdatedDate,
+        pubDate,
         content: await renderForFeed(post.body, site),
         link: `${metadata.slug}/${post.id}/`,
       });
     }
   }
+  items.sort(
+    (a, b) => (b.pubDate?.valueOf() ?? 0) - (a.pubDate?.valueOf() ?? 0),
+  );
   return rss({
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,

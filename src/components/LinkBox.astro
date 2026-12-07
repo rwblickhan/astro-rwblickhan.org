@@ -1,4 +1,6 @@
 ---
+import FormattedDate from "./FormattedDate.astro";
+
 export interface Props {
   title: string;
   href: string;
@@ -16,12 +18,16 @@ const { title, href, description, lastUpdatedDate, publicationDate } =
   {description && <p>{description}</p>}
   {
     lastUpdatedDate && (
-      <p>Last updated: {lastUpdatedDate.toLocaleDateString()}</p>
+      <p>
+        Last updated: <FormattedDate date={lastUpdatedDate} />
+      </p>
     )
   }
   {
     publicationDate && (
-      <p>Originally published: {publicationDate.toLocaleDateString()}</p>
+      <p>
+        Originally published: <FormattedDate date={publicationDate} />
+      </p>
     )
   }
 </a>

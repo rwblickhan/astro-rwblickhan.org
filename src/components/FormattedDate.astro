@@ -1,0 +1,16 @@
+---
+// Frontmatter dates are stored as UTC (date-only values parse as UTC midnight),
+// so format in UTC to show the same calendar date regardless of build machine.
+export interface Props {
+  date: Date;
+}
+
+const { date } = Astro.props;
+
+const formatted = date.toLocaleDateString("en-US", {
+  dateStyle: "long",
+  timeZone: "UTC",
+});
+---
+
+<time datetime={date.toISOString().slice(0, 10)}>{formatted}</time>

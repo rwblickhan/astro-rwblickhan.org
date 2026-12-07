@@ -2,6 +2,9 @@ import { defineCollection } from "astro:content";
 import { z } from "astro/zod";
 import { glob } from "astro/loaders";
 
+// Accepts YAML dates/timestamps or ISO strings. Values are treated as UTC.
+const date = z.coerce.date();
+
 const creativeWriting = defineCollection({
   loader: glob({
     pattern: "**/*.md",
@@ -11,10 +14,7 @@ const creativeWriting = defineCollection({
     title: z.string(),
     description: z.string().optional(),
     type: z.enum(["fiction", "poetry"]).default("fiction"),
-    lastUpdatedDate: z
-      .string()
-      .or(z.date())
-      .transform((val) => new Date(val)),
+    lastUpdatedDate: date,
   }),
 });
 
@@ -25,10 +25,7 @@ const logs = defineCollection({
   }),
   schema: z.object({
     title: z.string(),
-    lastUpdatedDate: z
-      .string()
-      .or(z.date())
-      .transform((val) => new Date(val)),
+    lastUpdatedDate: date,
   }),
 });
 
@@ -40,10 +37,7 @@ const evergreen = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    lastUpdatedDate: z
-      .string()
-      .or(z.date())
-      .transform((val) => new Date(val)),
+    lastUpdatedDate: date,
     floatImages: z.boolean().optional(),
   }),
 });
@@ -56,14 +50,8 @@ const newsletters = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string().optional(),
-    lastUpdatedDate: z
-      .string()
-      .or(z.date())
-      .transform((val) => new Date(val)),
-    publicationDate: z
-      .string()
-      .or(z.date())
-      .transform((val) => new Date(val)),
+    lastUpdatedDate: date,
+    publicationDate: date,
     season: z.number(),
     floatImages: z.boolean().optional(),
   }),

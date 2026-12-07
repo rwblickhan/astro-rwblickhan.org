@@ -1,6 +1,7 @@
 ---
 import type { MarkdownHeading } from "astro";
 import MailIcon from "../components/MailIcon.astro";
+import FormattedDate from "../components/FormattedDate.astro";
 import type { Collection } from "../content.config.ts";
 import BaseLayout from "./BaseLayout.astro";
 
@@ -44,12 +45,14 @@ const {
         <p>
           <strong>
             {lastUpdatedDate && (
-              <span>Last updated: {lastUpdatedDate.toLocaleDateString()}</span>
+              <span>
+                Last updated: <FormattedDate date={lastUpdatedDate} />
+              </span>
             )}
             {lastUpdatedDate && publicationDate && <span> | </span>}
             {publicationDate && (
               <span>
-                Originally published: {publicationDate.toLocaleDateString()}
+                Originally published: <FormattedDate date={publicationDate} />
               </span>
             )}
           </strong>
