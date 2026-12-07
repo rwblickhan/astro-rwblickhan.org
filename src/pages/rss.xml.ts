@@ -13,7 +13,23 @@ const images = import.meta.glob<{ default: ImageMetadata }>(
 
 const MAX_FEED_IMAGE_WIDTH = 1280;
 
-async function renderForFeed(body: string, site: URL) {
+// Feed readers often don't resolve relative URLs, so rewrite them as absolute
+// URLs relative to the post's own URL (handles "/path", "../x", and "#frag").
+function absolutize(attribute: string, base: URL): sanitizeHtml.Transformer {
+  return (tagName, attribs) => {
+    const value = attribs[attribute];
+    if (value) {
+      try {
+        attribs[attribute] = new URL(value, base).href;
+      } catch {
+        // Leave unparseable URLs untouched
+      }
+    }
+    return { tagName, attribs };
+  };
+}
+
+async function renderForFeed(body: string, site: URL, postUrl: URL) {
   let { html } = markdownToHtml(body, { features: { math: false } });
   const sources = new Set(
     [...html.matchAll(/<img src="((?:\.\.\/+)+assets\/[^"]+)"/g)].map((match) => match[1]),
@@ -39,6 +55,10 @@ async function renderForFeed(body: string, site: URL) {
       li: ["id"],
       a: ["href", "id"],
     },
+    transformTags: {
+      a: absolutize("href", postUrl),
+      img: absolutize("src", postUrl),
+    },
   });
 }
 
@@ -62,11 +82,12 @@ export async function GET(context: APIContext) {
         "publicationDate" in post.data
           ? post.data.publicationDate
           : post.data.lastUpdatedDate;
+      const link = `${metadata.slug}/${post.id}/`;
       items.push({
         title: post.data.title,
         pubDate,
-        content: await renderForFeed(post.body, site),
-        link: `${metadata.slug}/${post.id}/`,
+        content: await renderForFeed(post.body, site, new URL(link, site)),
+        link,
       });
     }
   }
