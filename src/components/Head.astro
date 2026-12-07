@@ -118,10 +118,17 @@ const blogJsonLd = lastUpdatedDate && {
   <script is:inline type="speculationrules">
     {
       "prerender": [
-        { "where": { "href_matches": "/*" }, "eagerness": "moderate" }
-      ],
-      "prefetch": [
-        { "where": { "href_matches": "/*" }, "eagerness": "moderate" }
+        {
+          "where": {
+            "and": [
+              { "href_matches": "/*" },
+              { "not": { "href_matches": "/*.(xml|pdf|mp3|png|jpg|jpeg|webp|gif|json|txt)" } },
+              { "not": { "href_matches": "/_astro/*" } },
+              { "not": { "href_matches": "/pagefind/*" } }
+            ]
+          },
+          "eagerness": "moderate"
+        }
       ]
     }
   </script>
