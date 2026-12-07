@@ -33,60 +33,64 @@ const {
     lastUpdatedDate={lastUpdatedDate}
     publicationDate={publicationDate}
   />
-  <Nav parentCollection={parentCollection} />
-  <main>
+  <body>
+    <Nav parentCollection={parentCollection} />
+    <main>
+      {
+        shouldIndex ? (
+          <article class={width} data-pagefind-body>
+            <slot />
+          </article>
+        ) : (
+          <article class={width}>
+            <slot />
+          </article>
+        )
+      }
+    </main>
+    <dialog id="search-modal">
+      <div id="search-modal-inner">
+        <PagefindSearch
+          id="search"
+          uiOptions={{ showSubResults: true, showImages: false }}
+        />
+      </div>
+    </dialog>
+    <dialog id="map-modal">
+      <select id="map-input" autofocus aria-label="Go to category">
+        <option value="" disabled selected>Go to…</option>
+        <option value="Evergreen">Evergreen</option>
+        <option value="Newsletters">Newsletters</option>
+        <option value="Creative Writing">Creative Writing</option>
+        <option value="Logs">Logs</option>
+        <option value="Gallery">Gallery</option>
+      </select>
+    </dialog>
     {
-      shouldIndex ? (
-        <article class={width} data-pagefind-body>
-          <slot />
-        </article>
-      ) : (
-        <article class={width}>
-          <slot />
-        </article>
+      headings && headings.length > 0 && (
+        <div id="toc-trigger">
+          <TocNavIcon />
+        </div>
       )
     }
-  </main>
-  <dialog id="search-modal">
-    <div id="search-modal-inner">
-      <PagefindSearch
-        id="search"
-        uiOptions={{ showSubResults: true, showImages: false }}
-      />
-    </div>
-  </dialog>
-  <dialog id="map-modal">
-    <select id="map-input" autofocus aria-label="Go to category">
-      <option value="" disabled selected>Go to…</option>
-      <option value="Evergreen">Evergreen</option>
-      <option value="Newsletters">Newsletters</option>
-      <option value="Creative Writing">Creative Writing</option>
-      <option value="Logs">Logs</option>
-      <option value="Gallery">Gallery</option>
-    </select>
-  </dialog>
-  {headings && headings.length > 0 && (
-    <div id="toc-trigger">
-      <TocNavIcon />
-    </div>
-  )}
-  {
-    headings && headings.length > 0 && (
-      <dialog id="toc-modal" popover>
-        <nav aria-label="Table of contents">
-          <ol>
-            {headings
-              .filter((h: MarkdownHeading) => h.depth <= 3)
-              .map((h: MarkdownHeading) => (
-                <li class:list={[{ "depth-3": h.depth === 3 }]}>
-                  <a href={"#" + h.slug}>{h.text}</a>
-                </li>
-              ))}
-          </ol>
-        </nav>
-      </dialog>
-    )
-  }
+    {
+      headings && headings.length > 0 && (
+        <dialog id="toc-modal" popover>
+          <nav aria-label="Table of contents">
+            <ol>
+              {headings
+                .filter((h: MarkdownHeading) => h.depth <= 3)
+                .map((h: MarkdownHeading) => (
+                  <li class:list={[{ "depth-3": h.depth === 3 }]}>
+                    <a href={"#" + h.slug}>{h.text}</a>
+                  </li>
+                ))}
+            </ol>
+          </nav>
+        </dialog>
+      )
+    }
+  </body>
 </html>
 
 <style>
@@ -233,11 +237,11 @@ const {
   });
 
   const mapRoutes: Record<string, string> = {
-    "Evergreen": "/evergreen",
-    "Newsletters": "/newsletters",
+    Evergreen: "/evergreen",
+    Newsletters: "/newsletters",
     "Creative Writing": "/creativewriting",
-    "Logs": "/logs",
-    "Gallery": "/gallery",
+    Logs: "/logs",
+    Gallery: "/gallery",
   };
   const mapInput = document.getElementById("map-input") as HTMLInputElement;
   mapInput?.addEventListener("change", () => {
