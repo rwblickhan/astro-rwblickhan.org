@@ -1,6 +1,6 @@
 ---
 title: You Might Not Think You Need A Milk Frother... (rwblog S6E1)
-lastUpdatedDate: 2026-04-27 00:31:52.761002+00:00
+lastUpdatedDate: 2026-12-06 00:31:52.761002+00:00
 publicationDate: 2022-12-11 00:31:52.761002+00:00
 season: 6
 ---
@@ -106,7 +106,7 @@ Libraries are, alongside public transit, one of the great triumphs of the public
 
 ## What’s New On The Site
 
-Inspired by [my pal Yuan](https://yzhang0.github.io/food.html), I wrote up a few [restaurant recommendations](/misc/restaurantrecs/) for San Francisco and Vancouver. I’ll add more over time as I think of them!
+Inspired by [my pal Yuan](https://yzhang0.github.io/food.html), I wrote up a few [restaurant recommendations](/evergreen/restaurantrecs/) for San Francisco and Vancouver. I’ll add more over time as I think of them!
 
 ## Next Time
 

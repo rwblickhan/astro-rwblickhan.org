@@ -1,7 +1,7 @@
 ---
 title: "Vim Plugins for 2023"
 publicationDate: 2023-06-14
-lastUpdatedDate: 2026-04-27
+lastUpdatedDate: 2026-12-06
 season: 6
 description: "An evergreen list of vim plugins I use."
 ---
@@ -41,7 +41,7 @@ set clipboard+=unnamedplus
 
 ## Highlighted Yanks
 
-When yanking, especially with [text objects](/technical/til/20230415-vim-text-objects), I want the yanked text to be highlighted briefly to make sure I actually yanked the right thing.
+When yanking, especially with [text objects](/evergreen/technical-tils#vim-text-objects), I want the yanked text to be highlighted briefly to make sure I actually yanked the right thing.
 In neovim, that can be done with this function:
 
 ```vimscript
@@ -75,7 +75,7 @@ which doesn't often come up but is a nice quality-of-life improvement when it do
 
 ## speeddating.vim
 
-vim has `<C-a>` and `<C-x>` for [numeric increment and decrement](/technical/til/20230527-numeric-increment-decrement-in-vim), but they don't play well with dates formatted like YYYY-MM-DD;
+vim has `<C-a>` and `<C-x>` for [numeric increment and decrement](/evergreen/technical-tils#numeric-increment-and-decrement-in-vim), but they don't play well with dates formatted like YYYY-MM-DD;
 they interpret the months and days as negative numbers. [speeddating.vim](https://github.com/tpope/vim-speeddating) fixes them to respect date formatting.
 
 ## repeat.vim

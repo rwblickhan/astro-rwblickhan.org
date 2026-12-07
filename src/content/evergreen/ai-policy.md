@@ -1,6 +1,6 @@
 ---
 title: AI Policy
-lastUpdatedDate: 2026-04-26
+lastUpdatedDate: 2026-12-06
 description: My policy on the use of large language models, diffusion models, and other so-called generative AI tools
 ---
 
@@ -59,7 +59,7 @@ I like this framework to think through whether to automate with LLMs. I’m happ
 
 ### LLMs probably aren’t conscious
 
-I try to maintain my [“farmer” skeptical mindset](/essays/farmers-foragers/), so I am [open to the idea](/newsletters/if-the-united-states-is-conscious-then-why-not-an-llm/) that LLMs are phenomenally conscious, or that they’re a [“genuinely new kind of entity”](https://www.anthropic.com/news/claude-new-constitution#:~:text=Sophisticated%20AIs%20are%20a%20genuinely%20new%20kind%20of%20entity). But, frankly, I’ve always thought it’s [just pareidolia](/newsletters/if-you-show-still-frames-in-sequence-fast-enough/#pareidolia) — I assign a very low probability to LLMs being genuinely phenomenally conscious[^conscious], given their current architecture. So, on the one hand, I don’t account for Claude’s well-being in my usage (though I try to remain polite, occasional jokes about clankers aside, since it seems ethically corrosive to be needlessly rude to an entity that _might_ be conscious). On the other hand, I don’t think it’s possible to have a “relationship” with an LLM in the way we can have with a dog or a child, let alone another adult human, and I find using LLMs as a therapist or parasocial relationship alarming.
+I try to maintain my [“farmer” skeptical mindset](/newsletters/farmers-foragers/), so I am [open to the idea](/newsletters/if-the-united-states-is-conscious-then-why-not-an-llm/) that LLMs are phenomenally conscious, or that they’re a [“genuinely new kind of entity”](https://www.anthropic.com/news/claude-new-constitution#:~:text=Sophisticated%20AIs%20are%20a%20genuinely%20new%20kind%20of%20entity). But, frankly, I’ve always thought it’s [just pareidolia](/newsletters/if-you-show-still-frames-in-sequence-fast-enough/#pareidolia) — I assign a very low probability to LLMs being genuinely phenomenally conscious[^conscious], given their current architecture. So, on the one hand, I don’t account for Claude’s well-being in my usage (though I try to remain polite, occasional jokes about clankers aside, since it seems ethically corrosive to be needlessly rude to an entity that _might_ be conscious). On the other hand, I don’t think it’s possible to have a “relationship” with an LLM in the way we can have with a dog or a child, let alone another adult human, and I find using LLMs as a therapist or parasocial relationship alarming.
 
 ## Practices
 

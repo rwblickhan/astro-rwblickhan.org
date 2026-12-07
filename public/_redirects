@@ -1,0 +1,148 @@
+# Real HTTP redirects, applied by Cloudflare Workers Static Assets.
+# https://developers.cloudflare.com/workers/static-assets/redirects/
+# Order matters: the first matching rule wins, and static rules must come before splats.
+
+# Short URLs served in place (200 = proxy, URL stays the same; pages declare canonical)
+/about /evergreen/about/ 200
+/about/ /evergreen/about/ 200
+/ai /evergreen/ai-policy/ 200
+/ai/ /evergreen/ai-policy/ 200
+/uses /newsletters/2024-apps/ 200
+/uses/ /newsletters/2024-apps/ 200
+
+# Vanity URLs
+/canon /evergreen/biblioteca-personal 301
+/canon/ /evergreen/biblioteca-personal 301
+/colophon /#colophon 301
+/colophon/ /#colophon 301
+/glossary /evergreen/pattern-language 301
+/glossary/ /evergreen/pattern-language 301
+/lexicon /evergreen/pattern-language 301
+/lexicon/ /evergreen/pattern-language 301
+/podroll /evergreen/wander 301
+/podroll/ /evergreen/wander 301
+/slashes /evergreen/slashes 301
+/slashes/ /evergreen/slashes 301
+/til /evergreen/technical-tils 301
+/til/ /evergreen/technical-tils 301
+/wander /evergreen/wander 301
+/wander/ /evergreen/wander 301
+/evergreen/blogroll /evergreen/wander 301
+/evergreen/blogroll/ /evergreen/wander 301
+/evergreen/small-things /evergreen/bliss-list 301
+/evergreen/small-things/ /evergreen/bliss-list 301
+
+# Legacy /misc -> /evergreen
+/misc/small-things /evergreen/bliss-list 301
+/misc/small-things/ /evergreen/bliss-list 301
+/misc /evergreen 301
+/misc/ /evergreen 301
+
+# Legacy /essays -> /newsletters
+/essays /newsletters 301
+/essays/ /newsletters 301
+
+# Legacy /fiction and /poetry -> /creativewriting
+/fiction /creativewriting 301
+/fiction/ /creativewriting 301
+/poetry /creativewriting#poetry 301
+/poetry/ /creativewriting#poetry 301
+
+# Legacy /technical
+/technical /newsletters 301
+/technical/ /newsletters 301
+/technical/dotfiles /newsletters/2023-command-line-tools 301
+/technical/dotfiles/ /newsletters/2023-command-line-tools 301
+/technical/vim-plugins /newsletters/2023-vim-plugins 301
+/technical/vim-plugins/ /newsletters/2023-vim-plugins 301
+/technical/vscode-plugins /newsletters/2023-vscode-plugins 301
+/technical/vscode-plugins/ /newsletters/2023-vscode-plugins 301
+/technical/technical-reading-list /evergreen/technical-reading-list 301
+/technical/technical-reading-list/ /evergreen/technical-reading-list 301
+
+# Legacy TILs -> anchors on /evergreen/technical-tils
+/technical/til/20230415-vim-text-objects /evergreen/technical-tils#vim-text-objects 301
+/technical/til/20230415-vim-text-objects/ /evergreen/technical-tils#vim-text-objects 301
+/technical/til/20230419-vim-text-motions /evergreen/technical-tils#vim-text-motions 301
+/technical/til/20230419-vim-text-motions/ /evergreen/technical-tils#vim-text-motions 301
+/technical/til/20230420-position-sticky-scrolling /evergreen/technical-tils#position-sticky-and-scrolling 301
+/technical/til/20230420-position-sticky-scrolling/ /evergreen/technical-tils#position-sticky-and-scrolling 301
+/technical/til/20230421-scroll-padding /evergreen/technical-tils#scroll-padding 301
+/technical/til/20230421-scroll-padding/ /evergreen/technical-tils#scroll-padding 301
+/technical/til/20230430-web-workers /evergreen/technical-tils#web-workers 301
+/technical/til/20230430-web-workers/ /evergreen/technical-tils#web-workers 301
+/technical/til/20230503-filter-by-date-in-obsidian-dataview /evergreen/technical-tils#filter-by-date-in-obsidian-dataview 301
+/technical/til/20230503-filter-by-date-in-obsidian-dataview/ /evergreen/technical-tils#filter-by-date-in-obsidian-dataview 301
+/technical/til/20230505-star-and-sharp-in-vim /evergreen/technical-tils#-and--in-vim 301
+/technical/til/20230505-star-and-sharp-in-vim/ /evergreen/technical-tils#-and--in-vim 301
+/technical/til/20230520-sort-in-vim /evergreen/technical-tils#sort-in-vim 301
+/technical/til/20230520-sort-in-vim/ /evergreen/technical-tils#sort-in-vim 301
+/technical/til/20230527-numeric-increment-decrement-in-vim /evergreen/technical-tils#numeric-increment-and-decrement-in-vim 301
+/technical/til/20230527-numeric-increment-decrement-in-vim/ /evergreen/technical-tils#numeric-increment-and-decrement-in-vim 301
+/technical/til/20230607-walking-directories-with-globs-in-rust /evergreen/technical-tils#walking-directories-with-globs-in-rust 301
+/technical/til/20230607-walking-directories-with-globs-in-rust/ /evergreen/technical-tils#walking-directories-with-globs-in-rust 301
+/technical/til/20230610-border-in-swiftui /evergreen/technical-tils#border-with-corner-radius-in-swiftui 301
+/technical/til/20230610-border-in-swiftui/ /evergreen/technical-tils#border-with-corner-radius-in-swiftui 301
+/technical/til/20230615-relative-line-numbers-in-vim /evergreen/technical-tils#relative-line-numbers-in-vim 301
+/technical/til/20230615-relative-line-numbers-in-vim/ /evergreen/technical-tils#relative-line-numbers-in-vim 301
+/technical/til/20230703-computed-property-names-javascript /evergreen/technical-tils#computed-property-names-in-javascript 301
+/technical/til/20230703-computed-property-names-javascript/ /evergreen/technical-tils#computed-property-names-in-javascript 301
+/technical/til/20230714-state-initialization-in-swiftui /evergreen/technical-tils#state-initialization-in-swiftui 301
+/technical/til/20230714-state-initialization-in-swiftui/ /evergreen/technical-tils#state-initialization-in-swiftui 301
+/technical/til/20230717-smartcase-in-vim /evergreen/technical-tils#smartcase-in-vim 301
+/technical/til/20230717-smartcase-in-vim/ /evergreen/technical-tils#smartcase-in-vim 301
+/technical/til/20230723-vim-visual-paste-without-yank /evergreen/technical-tils#visual-paste-without-yank-in-vim 301
+/technical/til/20230723-vim-visual-paste-without-yank/ /evergreen/technical-tils#visual-paste-without-yank-in-vim 301
+/technical/til/20230727-vim-abbreviations /evergreen/technical-tils#abbreviations-in-vim 301
+/technical/til/20230727-vim-abbreviations/ /evergreen/technical-tils#abbreviations-in-vim 301
+/technical/til/20230728-macro-registers-in-vim /evergreen/technical-tils#macro-registers-in-vim 301
+/technical/til/20230728-macro-registers-in-vim/ /evergreen/technical-tils#macro-registers-in-vim 301
+/technical/til/20230802-command-k-via-raycast /evergreen/technical-tils#command-k-bars-in-any-app-via-raycast 301
+/technical/til/20230802-command-k-via-raycast/ /evergreen/technical-tils#command-k-bars-in-any-app-via-raycast 301
+/technical/til/20230820-tmux-in-vscode /evergreen/technical-tils#setting-up-tmux-in-vs-code 301
+/technical/til/20230820-tmux-in-vscode/ /evergreen/technical-tils#setting-up-tmux-in-vs-code 301
+/technical/til/20230901-adjacent-sibling-combinator /evergreen/technical-tils#adjacent-sibling-combinator-in-css 301
+/technical/til/20230901-adjacent-sibling-combinator/ /evergreen/technical-tils#adjacent-sibling-combinator-in-css 301
+/technical/til/20230921-cloudflare-notifications /evergreen/technical-tils#cloudflare-notifications 301
+/technical/til/20230921-cloudflare-notifications/ /evergreen/technical-tils#cloudflare-notifications 301
+/technical/til/20231228-javascript-arguments /evergreen/technical-tils#javascript-arguments-object 301
+/technical/til/20231228-javascript-arguments/ /evergreen/technical-tils#javascript-arguments-object 301
+/technical/til/20231229-cloudflare-pages-functions /evergreen/technical-tils#cloudflare-pages-functions 301
+/technical/til/20231229-cloudflare-pages-functions/ /evergreen/technical-tils#cloudflare-pages-functions 301
+/technical/til/20240111-fish-directory-history /evergreen/technical-tils#fish-shell-directory-history 301
+/technical/til/20240111-fish-directory-history/ /evergreen/technical-tils#fish-shell-directory-history 301
+/technical/til/20240218-fzf-preview-options /evergreen/technical-tils#fzf-preview-options 301
+/technical/til/20240218-fzf-preview-options/ /evergreen/technical-tils#fzf-preview-options 301
+/technical/til/20240219-no-case-declarations /evergreen/technical-tils#no-case-declarations-in-eslint 301
+/technical/til/20240219-no-case-declarations/ /evergreen/technical-tils#no-case-declarations-in-eslint 301
+/technical/til/20240311-template-literals-with-tag-functions /evergreen/technical-tils#template-literals-with-tag-functions-in-javascript 301
+/technical/til/20240311-template-literals-with-tag-functions/ /evergreen/technical-tils#template-literals-with-tag-functions-in-javascript 301
+/technical/til/20240325-typescript-using /evergreen/technical-tils#typescript-using-keyword 301
+/technical/til/20240325-typescript-using/ /evergreen/technical-tils#typescript-using-keyword 301
+/technical/til/20240407-adding-methods-to-prototypes-typescript /evergreen/technical-tils#adding-methods-to-prototypes-in-typescript 301
+/technical/til/20240407-adding-methods-to-prototypes-typescript/ /evergreen/technical-tils#adding-methods-to-prototypes-in-typescript 301
+/technical/til/20240409-custom-keyboard-shortcuts-on-macos /evergreen/technical-tils#custom-keyboard-shortcuts-on-macos 301
+/technical/til/20240409-custom-keyboard-shortcuts-on-macos/ /evergreen/technical-tils#custom-keyboard-shortcuts-on-macos 301
+/technical/til/20240410-search-in-git-log /evergreen/technical-tils#search-in-git-log 301
+/technical/til/20240410-search-in-git-log/ /evergreen/technical-tils#search-in-git-log 301
+/technical/til/20240810-iterm2-smart-selection /evergreen/technical-tils#smart-selection-in-iterm2 301
+/technical/til/20240810-iterm2-smart-selection/ /evergreen/technical-tils#smart-selection-in-iterm2 301
+/technical/til/20240823-iterm2-find-urls /evergreen/technical-tils#find-urls-in-iterm2 301
+/technical/til/20240823-iterm2-find-urls/ /evergreen/technical-tils#find-urls-in-iterm2 301
+/technical/til/20241003-iphone-back-tap /evergreen/technical-tils#iphone-back-tap 301
+/technical/til/20241003-iphone-back-tap/ /evergreen/technical-tils#iphone-back-tap 301
+/technical/til/20241018-using-shoelace-with-preact-and-vite /evergreen/technical-tils#using-shoelace-with-preact--vite 301
+/technical/til/20241018-using-shoelace-with-preact-and-vite/ /evergreen/technical-tils#using-shoelace-with-preact--vite 301
+/technical/til/20250205-mailto-header-fields /evergreen/technical-tils#mailto-header-fields 301
+/technical/til/20250205-mailto-header-fields/ /evergreen/technical-tils#mailto-header-fields 301
+/technical/til/20250519-caching-in-github-actions /evergreen/technical-tils#caching-in-github-actions 301
+/technical/til/20250519-caching-in-github-actions/ /evergreen/technical-tils#caching-in-github-actions 301
+/technical/til/20250527-hgroup /evergreen/technical-tils#hgroup 301
+/technical/til/20250527-hgroup/ /evergreen/technical-tils#hgroup 301
+
+# Splats (must come after all static rules)
+/misc/* /evergreen/:splat 301
+/essays/* /newsletters/:splat 301
+/fiction/* /creativewriting/:splat 301
+/poetry/* /creativewriting/:splat 301
+/technical/* /newsletters/:splat 301

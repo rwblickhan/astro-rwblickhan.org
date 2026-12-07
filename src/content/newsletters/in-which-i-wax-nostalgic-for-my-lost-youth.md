@@ -1,6 +1,6 @@
 ---
 title: In Which I Wax Nostalgic for My Lost Youth (rwblog S6E3)
-lastUpdatedDate: 2026-04-27 05:48:44.084227+00:00
+lastUpdatedDate: 2026-12-06 05:48:44.084227+00:00
 publicationDate: 2023-02-09 05:48:44.084227+00:00
 season: 6
 ---
@@ -101,7 +101,7 @@ That’s such an interesting concept! It’s easy to forget as adults but learni
 
 - Related to the above cleanup, I also wrote up a [tools for thought reading list](/evergreen/tools-for-thought-reading-list/). Right now it’s basically just a bunch of blogs I happen to like, but I’d like to add more resources as I encounter them. Perhaps I’ll write a reading list for each category? 🤔
 
-- I recently built an Obsidian plugin called [tag-search](https://github.com/rwblickhan/obsidian-tag-search). In the spirit of [“working with the garage door up”](https://notes.andymatuschak.org/z21cgR9K3UcQ5a7yPsj2RUim3oM2TzdBByZu), I also wrote [a post about building it](/technical/obsidian-plugin/)!
+- I recently built an Obsidian plugin called [tag-search](https://github.com/rwblickhan/obsidian-tag-search). In the spirit of [“working with the garage door up”](https://notes.andymatuschak.org/z21cgR9K3UcQ5a7yPsj2RUim3oM2TzdBByZu), I also wrote [a post about building it](/newsletters/obsidian-plugin/)!
 
 - Some friends and I recently attended the SF Chronicle’s Data Trivia Night at Manny’s and... [we won](https://www.sfchronicle.com/about/newsroomnews/article/data-trivia-night-17747401.php)? Although note the sassiness: “Despite coming out on top, the winning team only scored 64% of possible points.” 😊
 

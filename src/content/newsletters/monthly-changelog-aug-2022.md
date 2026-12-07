@@ -1,6 +1,6 @@
 ---
 title: Monthly Changelog (Aug 2022)
-lastUpdatedDate: 2024-07-17 04:08:15.806345+00:00 
+lastUpdatedDate: 2026-12-06 04:08:15.806345+00:00 
 publicationDate: 2022-09-02 04:08:15.806345+00:00 
 season: 5
 ---
@@ -11,7 +11,7 @@ Hey all, here's what's new on [rwblickhan.org](https://rwblickhan.org) this mont
 
 ## General Site Updates
 
-- I cleaned up the site taxonomy a bit. It's now (mostly) cleanly separated between [fiction](/fiction/), [newsletters](/newsletters/), [book/film logs](/logs/), and the [gallery](/gallery/).
+- I cleaned up the site taxonomy a bit. It's now (mostly) cleanly separated between [fiction](/creativewriting), [newsletters](/newsletters/), [book/film logs](/logs/), and the [gallery](/gallery/).
 - While I was at it, I also cleaned up the section pages. Each page now gets a cute little card!
 - I also added RSS (well, JSON Feed), so you can subscribe via your favorite RSS reader, like [NetNewsWire](https://netnewswire.com).
 

@@ -1,6 +1,6 @@
 ---
 title: Once The Canadians In The Audience Recover From Their Shock… (rwblog S6E9)
-lastUpdatedDate: 2026-04-27 01:07:54.272886+00:00
+lastUpdatedDate: 2026-12-06 01:07:54.272886+00:00
 publicationDate: 2023-09-04 01:07:54.272886+00:00
 season: 6
 ---
@@ -35,7 +35,7 @@ Friend of the newsletter (can I say friend of the newsletter? Who knows!) Kerls 
 
 ## What Are The Haps My Friends
 
-I wrote a couple things on my lil garden on the internets recently. First up I wrote about [how I set yearly goals](/essays/yearly-goals/), which unfortunately ended up with a bit of a techbro vibe 🤷‍♀️ I also set up a [pattern language](/misc/pattern-language/), where I define some mental models that I tend to use, mostly so that I can link to them in the future — you can see a couple of those links above.
+I wrote a couple things on my lil garden on the internets recently. First up I wrote about [how I set yearly goals](/newsletters/yearly-goals/), which unfortunately ended up with a bit of a techbro vibe 🤷‍♀️ I also set up a [pattern language](/evergreen/pattern-language/), where I define some mental models that I tend to use, mostly so that I can link to them in the future — you can see a couple of those links above.
 
 I also updated the search page to only search titles — that is, I made it more of a quick-jump page — because that’s personally more useful than a full-site search.
 

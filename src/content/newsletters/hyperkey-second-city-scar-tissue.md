@@ -1,6 +1,6 @@
 ---
 title: Hyperkey Second City Scar Tissue
-lastUpdatedDate: 2025-07-18
+lastUpdatedDate: 2026-12-06
 publicationDate: 2024-10-02
 season: 7
 ---
@@ -36,7 +36,7 @@ Recently I assigned a [hyperkey](https://rachsmith.com/hyperkey/) via the eponym
 
 The nice part is that this has native support in [Raycast](https://www.raycast.com) — you can even configure it to show a special icon! — so I can use the new hyperkey as a shortcut to open apps directly. In particular, I’ve set up a rough system of mnemonics for my most-used apps — hyper-T opens Things, hyper-C opens the console (well, iTerm2), hyper-O opens Obsidian, and so on. Conveniently, you can use the same Raycast shortcut to *hide* the app as well, which keeps my desktop windows nice and tidy.‌
 
-This may be a micro-optimization, but then again, [speed matters](/misc/pattern-language/#speed-matters).
+This may be a micro-optimization, but then again, [speed matters](/evergreen/pattern-language/#speed-matters).
 
 <hr />
 

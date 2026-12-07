@@ -1,7 +1,7 @@
 ---
 title: "Technical TILs"
 description: Small technical things I've learned over the years
-lastUpdatedDate: 2026-05-19
+lastUpdatedDate: 2026-12-06
 ---
 
 <!-- markdownlint-disable no-duplicate-heading -->
@@ -364,7 +364,7 @@ If the cursor is at the bottom, it's not as useful.
 Luckily, vim also provides the `zz` command the recenter the screen on the current line.
 You can also use `zt` and `zb` to put the current line at the top or bottom of the screen, respectively.
 
-VS Code also provides a "hybrid" line number, which is useful [if using VSCodeVim or VSCode Neovim](/technical/vscode-plugins#vscode-neovim).
+VS Code also provides a "hybrid" line number, which is useful [if using VSCodeVim or VSCode Neovim](/newsletters/2023-vscode-plugins#vscodevim).
 
 ### References
 
@@ -647,7 +647,7 @@ However, an extra neat fact is that `nextd` and `prevd` have [default keybinding
 ## fzf Preview Options
 
 [fzf](https://github.com/junegunn/fzf) is one of my all-time favourite pieces of software;
-it allows you to fuzzy-find entries in a list, which I use [all over my dotfiles](/technical/dotfiles/).
+it allows you to fuzzy-find entries in a list, which I use [all over my dotfiles](/newsletters/2023-command-line-tools).
 It has an absurd amount of additional functionality, however, some of which I'll explore now.
 
 One of my favorite little command-line utilities, based off [an example](https://github.com/junegunn/fzf/blob/master/ADVANCED.md#ripgrep-integration) in the fzf docs, combines fzf and [ripgrep](https://github.com/BurntSushi/ripgrep) to do fancy searching:

@@ -1,6 +1,6 @@
 ---
 title: How to Take Pills
-lastUpdatedDate: 2024-12-10
+lastUpdatedDate: 2026-12-06
 publicationDate: 2024-12-10
 season: 7
 ---
@@ -32,7 +32,7 @@ Here’s a few links I’ve been enjoying:
 
 ## In Other News
 
-I wrote two articles on software I love: [fish shell](/technical/why-fish/) and [Raycast](/technical/why-raycast/).
+I wrote two articles on software I love: [fish shell](/newsletters/why-fish/) and [Raycast](/newsletters/why-raycast/).
 
 [^illness]: Annoyingly, I was feeling much better at the start of this weekend, leading me to assume I had almost cleared the illness. Instead, I spectacularly lost my voice Saturday evening and by Monday had a nasty cough that kept me from sleeping. In fact the symptoms are so different I suspect I may have picked up a second illness en route to clearing the first. Alas.
 [^timing]: To be clear, I’m *within* the second week, i.e. it has been 7 days since initial symptoms (assuming this is a single illness). Don’t worry, I’m not sitting on a nasty cough for three weeks without seeing a doctor!

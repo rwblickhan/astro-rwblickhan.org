@@ -1,6 +1,6 @@
 ---
 title: Nevertheless, I Read Obsessively
-lastUpdatedDate: 2026-04-26
+lastUpdatedDate: 2026-12-06
 publicationDate: 2025-12-28
 season: 8
 ---
@@ -9,7 +9,7 @@ This year I read [60(ish) books and graphic novels](/logs/books-2025/), as well 
 
 It was a better year for my reading than [last year](/newsletters/best-of-the-rest/), particularly for fiction, but I still feel a degree of diminishing returns — I just didn’t read all that much that truly moved me. Nevertheless, I read obsessively. Who can say why?
 
-Next year, as part of my [yearly goals](/essays/yearly-goals/), I set a goal to read twelve specific books, including (among others) *Middlemarch*, *Infinite Jest*, *Jonathan Strange and Mr Norrell*, the Gormenghast trilogy, *Jane Eyre*, *Wide Sargasso Sea*, and a Pynchon novel. Is that an ambitious list? Perhaps, but they all feel valuable.
+Next year, as part of my [yearly goals](/newsletters/yearly-goals/), I set a goal to read twelve specific books, including (among others) *Middlemarch*, *Infinite Jest*, *Jonathan Strange and Mr Norrell*, the Gormenghast trilogy, *Jane Eyre*, *Wide Sargasso Sea*, and a Pynchon novel. Is that an ambitious list? Perhaps, but they all feel valuable.
 
 In any case, here’s a list of some of my favorites from this year. Next week I’ll follow up with films, television, and video games.
 

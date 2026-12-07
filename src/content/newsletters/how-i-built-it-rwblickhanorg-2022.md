@@ -1,13 +1,13 @@
 ---
 title: "How I Built It: rwblickhan.org (2022)"
-lastUpdatedDate: 2024-07-17 23:57:33.012600+00:00 
+lastUpdatedDate: 2026-12-06 23:57:33.012600+00:00 
 publicationDate: 2022-05-15 23:57:33.012600+00:00 
 season: 5
 ---
 
 Hey folks! This is a fairly technical newsletter about how I built the latest iteration of [my personal website](https://rwblickhan.org). If that doesn't interest you, feel free to skip this one! I'll be back soon with more essays 😃 (yes I do have actual essays in the pipeline).
 
-You can also view this [as a webpage](/technical/2022-site/)!
+You can also view this [as a webpage](/newsletters/2022-site/)!
 
 ## Main Setup
 
@@ -49,7 +49,7 @@ Publish divides content into **items**, **sections**, freeform **pages**, and a 
 As examples:
 
 - This page is an item!
-- [Its parent](/technical/) is a section.
+- [Its parent](/newsletters) is a section.
 - [Quotes](/evergreen/quotes/) is a freeform page.
 - [The homepage](https://rwblickhan.org) is the index page.
 

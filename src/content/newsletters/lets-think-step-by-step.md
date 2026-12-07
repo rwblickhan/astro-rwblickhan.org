@@ -1,6 +1,6 @@
 ---
 title: Let’s Think Step-by-Step
-lastUpdatedDate: 2025-03-10
+lastUpdatedDate: 2026-12-06
 publicationDate: 2025-03-10
 season: 7
 ---
@@ -18,7 +18,7 @@ Recently there’s been some Discourse™️ about the use of LLMs, with some no
 - Miriam Suzanne’s [“Tech continues to be political”](https://www.miriamsuzanne.com/2025/02/12/tech-ai-wtf/)
 - A confusing dustup on Bluesky involving the journalists / pundits Matthew Yglesias, Kevin Roose, Ezra Klein, Mike Masnick, and Casey Newton (among others), which [Max Read helpfully summarized](https://maxread.substack.com/p/the-ai-backlash-backlash)
 
-Frankly, a lot of it is exhausting, and some of it seems like folks talking past each other —  a great example of the [farmer-forager dichotomy](/essays/farmers-foragers/) I defined a while back. (At one point Bjarnason accuses Sloan of being a bullshitter-a-la-Harry-Frankfurt, which is a very farmer-on-forager move!)
+Frankly, a lot of it is exhausting, and some of it seems like folks talking past each other —  a great example of the [farmer-forager dichotomy](/newsletters/farmers-foragers/) I defined a while back. (At one point Bjarnason accuses Sloan of being a bullshitter-a-la-Harry-Frankfurt, which is a very farmer-on-forager move!)
 
 That said, I never want to be accused of having underthought things, and while I mostly stand by [my last post](/newsletters/but-what-is-it-good-for/), it does feel a little *too*... forager-y?
 

@@ -1,6 +1,6 @@
 ---
 title: A Deeply Ominous Fog Covering Up The Bay Bridge
-lastUpdatedDate: 2025-11-02
+lastUpdatedDate: 2026-12-06
 publicationDate: 2025-11-02
 season: 8
 ---
@@ -13,7 +13,7 @@ Yesterday a few friends decided to run a popup cafe out of their living room. I 
 
 ---
 
-On a related note, I’ve finally dialed in my matcha latte recipe: 3g to 2oz 175°F water, whisk, add 1tbsp simple syrup if sweetening, then add 6oz of steamed (or, realistically, lightly frothed) milk. For matcha on its own, I prefer 1.5 - 2g matcha to 2oz water, drunk straight. (I updated my [recipe](/essays/matcha-lattes/) as well.)
+On a related note, I’ve finally dialed in my matcha latte recipe: 3g to 2oz 175°F water, whisk, add 1tbsp simple syrup if sweetening, then add 6oz of steamed (or, realistically, lightly frothed) milk. For matcha on its own, I prefer 1.5 - 2g matcha to 2oz water, drunk straight. (I updated my [recipe](/newsletters/matcha-lattes/) as well.)
 
 ---
 

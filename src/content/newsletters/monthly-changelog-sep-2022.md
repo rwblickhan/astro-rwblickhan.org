@@ -1,6 +1,6 @@
 ---
 title: Monthly Changelog (Sep 2022)
-lastUpdatedDate: 2024-07-17 20:41:21.727318+00:00
+lastUpdatedDate: 2026-12-06 20:41:21.727318+00:00
 publicationDate: 2022-10-03 20:41:21.727318+00:00
 season: 5
 ---
@@ -12,7 +12,7 @@ Hello friendos!
 ## General Site Updates
 
 - I’ve added a [bookmarks page](/newsletters/bookmarks/) to collect a few of my favorite talks, articles, etc.
-- I cleaned up the site taxonomy a bit more by adding a [miscellaneous category](/misc/) for stuff like the bookmarks or quotes pages. (Hey, did you know I collect some of [my favorite quotes](/evergreen/quotes/)?)
+- I cleaned up the site taxonomy a bit more by adding a [miscellaneous category](/evergreen) for stuff like the bookmarks or quotes pages. (Hey, did you know I collect some of [my favorite quotes](/evergreen/quotes/)?)
 
 ## Life Updates
 

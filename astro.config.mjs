@@ -26,7 +26,10 @@ function workspaceRoot() {
 
 export default defineConfig({
   site: "https://rwblickhan.org",
-  integrations: [pagefind(), sitemap()],
+  integrations: [
+    pagefind(),
+    sitemap({ filter: (page) => !page.endsWith("/styleguide/") }),
+  ],
   cacheDir: process.env.ASTRO_CACHE_DIR ?? path.join(workspaceRoot(), "cache"),
   image: {
     service: {

@@ -1,6 +1,6 @@
 ---
 title: Did you know stone fruit like peaches and plums are coming into season this month? (rwblog S6E5)
-lastUpdatedDate: 2024-07-17 05:21:06.175303+00:00
+lastUpdatedDate: 2026-12-06 05:21:06.175303+00:00
 publicationDate: 2023-05-05 05:21:06.175303+00:00
 season: 6
 ---
@@ -68,7 +68,7 @@ To do this I decided to use an outliner, in particular [Zavala](https://zavala.v
 
 ## Site Updates
 
-I added a [TIL section](/technical/), where I’ve been trying to write short (\<500 word) posts about new things I learn technically, heavily inspired by inspired by [Simon Willison's TIL page](https://til.simonwillison.net). I also cleaned up how the hamburger menu up top works, but eh who cares about that.
+I added a [TIL section](/newsletters), where I’ve been trying to write short (\<500 word) posts about new things I learn technically, heavily inspired by inspired by [Simon Willison's TIL page](https://til.simonwillison.net). I also cleaned up how the hamburger menu up top works, but eh who cares about that.
 
 ![Rooibos asleep atop his mountain of blankets](../../assets/newsletters/rooibos_mountain.jpg)
 

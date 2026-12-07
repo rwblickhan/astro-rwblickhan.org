@@ -1,6 +1,6 @@
 ---
 title: An Intensively Researched, Finely-Crafted Educational Program Intended To Teach Children Values Like, Say, Curiosity
-lastUpdatedDate: 2026-04-18
+lastUpdatedDate: 2026-12-06
 publicationDate: 2026-04-18
 season: 8
 ---
@@ -43,7 +43,7 @@ That said: I’m almost more comfortable with footnotes because my site now has 
 
 ---
 
-I also set up a [“wander” page](/wander/), which is what kids used to call a blogroll. If you’re bored and looking for more to read, check it out!
+I also set up a [“wander” page](/evergreen/wander), which is what kids used to call a blogroll. If you’re bored and looking for more to read, check it out!
 
 [^paywall]: It’s behind a paywall, but Christman is a fantastic critic, so it’s well worth it.
 

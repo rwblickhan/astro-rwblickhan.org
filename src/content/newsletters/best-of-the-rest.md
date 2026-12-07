@@ -1,6 +1,6 @@
 ---
 title: Best of the Rest
-lastUpdatedDate: 2025-01-01
+lastUpdatedDate: 2026-12-06
 publicationDate: 2025-01-01
 season: 7
 ---
@@ -83,11 +83,11 @@ Apparently I listened to [217 new albums](/logs/albums-2024/) this year, half of
 
 ## Goals
 
-Now, one final aside. As you may know, I set [yearly goals](/essays/yearly-goals/) to encourage behaviors I want more of. In the spirit of New Years, and in case it’s of interest (and if it’s not, feel free to skip), here are how my goals from last year went:
+Now, one final aside. As you may know, I set [yearly goals](/newsletters/yearly-goals/) to encourage behaviors I want more of. In the spirit of New Years, and in case it’s of interest (and if it’s not, feel free to skip), here are how my goals from last year went:
 
 - ✅ Play 12 video games: see above!
 - ✅ Work through 3 textbooks: see above!
-- ✅ Write 12 [essays](/essays/) and 24 [newsletters](/newsletters/): see the last newsletter!
+- ✅ Write 12 [essays](/newsletters) and 24 [newsletters](/newsletters/): see the last newsletter!
 - ✅ Learn mixology: I learned [half a dozen](/newsletters/cocktail-codex/) cocktails
 - 💛 Finish a draft of REDACTED: instead of one full draft, I wrote two drafts of the first 3/4 of this novel
 - 💛 Learn a language: I did my Mochi flashcards every day — but I don’t think I learned that much

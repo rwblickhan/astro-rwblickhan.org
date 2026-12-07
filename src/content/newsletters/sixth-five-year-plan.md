@@ -1,6 +1,6 @@
 ---
 title: The Sixth Five-Year Plan
-lastUpdatedDate: 2024-07-17
+lastUpdatedDate: 2026-12-06
 publicationDate: 2024-06-21
 season: 7
 ---
@@ -13,7 +13,7 @@ When I joined Asana in the summer of 2019 as a fresh-faced new grad, my plan was
 
 Given I’m not writing this from a house along SW Marine Dr, the plan clearly underwent some adjustments along the way.
 
-I tend to plan about three-to-five years at a time — I even recommended it as one of my [28 pieces of advice for 28](/newsletters/28-pieces-of-advice-for-28/)! Anything shorter is more like a [yearly goal](/essays/yearly-goals/) — not enough to give a complete sense of meaning or progression — and anything longer is subject to the whims of Mother Time — obviated by deviations large and small that add up to an unforeseeable future.
+I tend to plan about three-to-five years at a time — I even recommended it as one of my [28 pieces of advice for 28](/newsletters/28-pieces-of-advice-for-28/)! Anything shorter is more like a [yearly goal](/newsletters/yearly-goals/) — not enough to give a complete sense of meaning or progression — and anything longer is subject to the whims of Mother Time — obviated by deviations large and small that add up to an unforeseeable future.
 
 So, as I came up on the end of that five-year plan, a sense of stagnation settled in. With some time to think provided by a break in wedding season, I realized it’s time to try something new — especially since the job market for software engineers is picking up.
 

@@ -1,6 +1,6 @@
 ---
 title: Perhaps The LLM Juice Isn’t Worth The Electrical Squeeze (rwblog S6E23)
-lastUpdatedDate: 2025-03-10
+lastUpdatedDate: 2026-12-06
 publicationDate: 2024-04-17
 season: 6
 ---
@@ -21,6 +21,6 @@ Anyway, I don’t really have a point; read that Molly White piece above for a v
 
 ## In Other News
 
-- I wrote another article, titled [“What’s the Deal with the Prisoner’s Dilemma?”](/essays/whats-the-deal-with-the-prisoners-dilemma/). Hopefully it answers the question in the title!
+- I wrote another article, titled [“What’s the Deal with the Prisoner’s Dilemma?”](/newsletters/whats-the-deal-with-the-prisoners-dilemma/). Hopefully it answers the question in the title!
 - I recently cohosted an open mic to celebrate the second (!) issue of our zine. We made a [lil website](https://sf-frens.org) (a very ugly lil website...) to celebrate, which also has all the zine content if you want to make your own copy.
 - This might sound absurd, but I’ve been manually updating the last-updated dates for all of these posts every time I changed one of them. That got annoying, so I finally wrote [a little pre-commit script](https://github.com/rwblickhan/astro-rwblickhan.org/blob/main/.husky/pre-commit) to take care of it for me.

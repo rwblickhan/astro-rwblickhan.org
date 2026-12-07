@@ -1,6 +1,6 @@
 ---
 title: Perplexed with Perplexity
-lastUpdatedDate: 2024-07-17 01:40:42.620904+00:00
+lastUpdatedDate: 2026-12-06 01:40:42.620904+00:00
 publicationDate: 2024-06-30 01:40:42.620904+00:00
 season: 7
 ---
@@ -42,6 +42,6 @@ Russell
 
 P.S. I know I said this would come in two weeks, but I’m bored and this seemed topical. I suspect newsletters will come more often for the next few weeks.
 
-P.P.S. I wrote up [what apps I’ve been using recently](/technical/2024-apps/). I’m not sure if anybody gets value out of lists like these, but I like reading them when other people post 🤷‍♀️
+P.P.S. I wrote up [what apps I’ve been using recently](/newsletters/2024-apps/). I’m not sure if anybody gets value out of lists like these, but I like reading them when other people post 🤷‍♀️
 
 [^quotes]: I note the irony that I’m quoting Heer at length with a link for context, not all that different than Perplexity is doing. The difference, of course, is that I’m a regular reader that sees every sponsored post and I currently have the site open to copy-paste quotes.
