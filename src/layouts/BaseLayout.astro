@@ -6,6 +6,7 @@ import PagefindSearch from "astro-pagefind/components/Search";
 import "@fontsource-variable/atkinson-hyperlegible-mono/wght.css";
 import "../styles/index.css";
 import type { MarkdownHeading } from "astro";
+import { SITE_SECTIONS } from "../consts";
 
 // export interface Props {
 //   title: string;
@@ -60,11 +61,7 @@ const {
     <dialog id="map-modal">
       <select id="map-input" autofocus aria-label="Go to category">
         <option value="" disabled selected>Go to…</option>
-        <option value="Evergreen">Evergreen</option>
-        <option value="Newsletters">Newsletters</option>
-        <option value="Creative Writing">Creative Writing</option>
-        <option value="Logs">Logs</option>
-        <option value="Gallery">Gallery</option>
+        {SITE_SECTIONS.map((s) => <option value={s.href}>{s.title}</option>)}
       </select>
     </dialog>
     {
@@ -237,16 +234,9 @@ const {
     }
   });
 
-  const mapRoutes: Record<string, string> = {
-    Evergreen: "/evergreen",
-    Newsletters: "/newsletters",
-    "Creative Writing": "/creativewriting",
-    Logs: "/logs",
-    Gallery: "/gallery",
-  };
-  const mapInput = document.getElementById("map-input") as HTMLInputElement;
+  const mapInput = document.getElementById("map-input") as HTMLSelectElement;
   mapInput?.addEventListener("change", () => {
-    const route = mapRoutes[mapInput.value];
+    const route = mapInput.value;
     if (route) {
       mapModal?.close();
       window.location.href = route;

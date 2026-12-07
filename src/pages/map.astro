@@ -1,5 +1,6 @@
 ---
 import IndexLayout from "../layouts/IndexLayout.astro";
+import { SITE_SECTIONS } from "../consts";
 
 const { title = "Map", description = "Sitemap for rwblickhan.org" } =
   Astro.props;
@@ -7,21 +8,12 @@ const { title = "Map", description = "Sitemap for rwblickhan.org" } =
 
 <IndexLayout title={title} description={description}>
   <ul>
-    <li>
-      <a href="/evergreen">Evergreen:</a> Occasionally-updated lists and living documents.
-    </li>
-    <li>
-      <a href="/newsletters">Newsletters:</a> Off-the-cuff, informal essays sent on
-      a regular basis.
-    </li>
-    <li>
-      <a href="/creativewriting">Creative Writing:</a> Short stories and poetry.
-    </li>
-    <li>
-      <a href="/logs">Logs:</a> I log everything I read, watch, play, and listen to.
-    </li>
-    <li>
-      <a href="/gallery">Gallery:</a> Photography.
-    </li>
+    {
+      SITE_SECTIONS.map((s) => (
+        <li>
+          <a href={s.href}>{s.title}:</a> {s.description}
+        </li>
+      ))
+    }
   </ul>
 </IndexLayout>
