@@ -30,6 +30,7 @@
     "accented": "^1.1.2",
     "markdownlint-cli": "^0.48.0",
     "prettier": "^3.8.1",
-    "prettier-plugin-astro": "^0.14.1"
+    "prettier-plugin-astro": "^0.14.1",
+    "sharp": "^0.35.4"
   }
 }
