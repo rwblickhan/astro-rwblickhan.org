@@ -54,13 +54,38 @@ const quotes = [
     <span class="visually-hidden">rwblickhan.org</span>
   </h1>
 
-  <p id="homepage-quote" style="text-align: center">
-    <em>{quotes[0].text}</em> — <Fragment set:html={quotes[0].citation} />
+  <p class="homepage-quote">
+    <span id="homepage-quote-text" aria-live="polite"
+      ><em>{quotes[0].text}</em> — <Fragment
+        set:html={quotes[0].citation}
+      /></span
+    >
+    <button
+      id="homepage-quote-refresh"
+      type="button"
+      aria-label="Show another quote"
+      title="Show another quote"
+      hidden
+    >
+      🎲
+    </button>
   </p>
   <script is:inline define:vars={{ quotes }}>
-    var q = quotes[Math.floor(Math.random() * quotes.length)];
-    document.getElementById("homepage-quote").innerHTML =
-      "<em>" + q.text + "</em> \u2014 " + q.citation;
+    var quoteText = document.getElementById("homepage-quote-text");
+    var refresh = document.getElementById("homepage-quote-refresh");
+    var current = -1;
+    function showRandomQuote() {
+      var i;
+      do {
+        i = Math.floor(Math.random() * quotes.length);
+      } while (quotes.length > 1 && i === current);
+      current = i;
+      quoteText.innerHTML =
+        "<em>" + quotes[i].text + "</em> \u2014 " + quotes[i].citation;
+    }
+    showRandomQuote();
+    refresh.hidden = false;
+    refresh.addEventListener("click", showRandomQuote);
   </script>
 
   <p>
@@ -280,6 +305,30 @@ const quotes = [
   </figure>
 
   <style>
+    .homepage-quote {
+      text-align: center;
+    }
+
+    #homepage-quote-refresh {
+      display: inline-block;
+      vertical-align: middle;
+      margin-inline-start: 0.6rem;
+      padding: 0;
+      background: none;
+      border: none;
+      cursor: pointer;
+      line-height: 1;
+      transition: transform 0.2s;
+
+      &[hidden] {
+        display: none;
+      }
+
+      &:hover {
+        transform: rotate(20deg);
+      }
+    }
+
     .cv {
       margin-block-start: 1rem;
     }
