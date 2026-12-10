@@ -4,13 +4,14 @@ import { getCollection } from "astro:content";
 import IndexLayout from "../../layouts/IndexLayout.astro";
 import LinkBox from "../../components/LinkBox.astro";
 import IndexGrid from "../../components/IndexGrid.astro";
+import { sectionDescription } from "../../consts";
 
 const posts = (await getCollection("evergreen")).sort(
   (a, b) => b.data.lastUpdatedDate.valueOf() - a.data.lastUpdatedDate.valueOf()
 );
 ---
 
-<IndexLayout title="Evergreen" description="Evergreen index page">
+<IndexLayout title="Evergreen" description={sectionDescription("/evergreen")}>
   <IndexGrid>
     {
       posts.map((post) => (

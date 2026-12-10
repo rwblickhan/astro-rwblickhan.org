@@ -4,6 +4,7 @@ import IndexLayout from "../../layouts/IndexLayout.astro";
 import LinkBox from "../../components/LinkBox.astro";
 import IndexGrid from "../../components/IndexGrid.astro";
 import Email from "../../components/Email.astro";
+import { sectionDescription } from "../../consts";
 const posts = (await getCollection("newsletters")).sort(
   (a, b) => b.data.publicationDate.valueOf() - a.data.publicationDate.valueOf(),
 );
@@ -12,7 +13,7 @@ const seasons = [...new Set(posts.map((post) => post.data.season))].sort(
 );
 ---
 
-<IndexLayout title="Newsletters" description="Newsletters index page">
+<IndexLayout title="Newsletters" description={sectionDescription("/newsletters")}>
   <Email />
 
   {

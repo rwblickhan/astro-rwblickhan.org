@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/BaseLayout.astro
 title: ""
-description: "Style guide for rwblickhan.org"
+description: "Sample headings, text, lists, code, and tables as they appear on this site."
 width: "small"
 ---
 

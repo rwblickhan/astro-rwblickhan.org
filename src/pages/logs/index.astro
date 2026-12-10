@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 
 import IndexStandardLayout from "../../layouts/IndexStandardLayout.astro";
+import { sectionDescription } from "../../consts";
 
 const posts = (await getCollection("logs")).sort(
   (a, b) => b.data.lastUpdatedDate.valueOf() - a.data.lastUpdatedDate.valueOf()
@@ -10,7 +11,7 @@ const posts = (await getCollection("logs")).sort(
 
 <IndexStandardLayout
   title="Logs"
-  description="Logs index page"
+  description={sectionDescription("/logs")}
   posts={posts}
   makeHref={(id) => `/logs/${id}`}
 >

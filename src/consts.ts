@@ -34,6 +34,9 @@ export const SITE_SECTIONS: SiteSection[] = [
   { title: "Gallery", href: "/gallery", description: "Photography." },
 ];
 
+export const sectionDescription = (href: string): string =>
+  SITE_SECTIONS.find((s) => s.href === href)!.description;
+
 export interface CollectionMetadata {
   title: string;
   slug: string;

@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 
 import IndexGrid from "../../components/IndexGrid.astro";
 import IndexLayout from "../../layouts/IndexLayout.astro";
+import { sectionDescription } from "../../consts";
 
 const allPosts = await getCollection("creativeWriting");
 const fictionPosts = allPosts
@@ -13,7 +14,7 @@ const poetryPosts = allPosts
   .sort((a, b) => b.data.lastUpdatedDate.valueOf() - a.data.lastUpdatedDate.valueOf());
 ---
 
-<IndexLayout title="Creative Writing" description="Creative writing index page">
+<IndexLayout title="Creative Writing" description={sectionDescription("/creativewriting")}>
   <h2>Fiction</h2>
   <IndexGrid posts={{ posts: fictionPosts, makeHref: (id) => `/creativewriting/${id}` }} />
   <h2 id="poetry">Poetry</h2>
