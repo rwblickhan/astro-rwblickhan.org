@@ -1,6 +1,6 @@
 ---
 title: Albums of 2026
-lastUpdatedDate: 2026-12-06
+lastUpdatedDate: 2026-12-10
 ---
 
 1. _Blood on the Tracks_, Bob Dylan
@@ -276,6 +276,7 @@ lastUpdatedDate: 2026-12-06
 271. _Deep Meridian EP_, Jamaica Suk
 272. _Whispers_, Jamaica Suk
 273. _wor$t man in america_, Slayyyter
+274. _Trans-Europe Express_, Kraftwerk
 
 ## Live Shows
 
