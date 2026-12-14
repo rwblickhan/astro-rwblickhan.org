@@ -21,5 +21,6 @@ Anyway, maybe I’ll have real thoughts soon. Right now I’m just exhausted —
 
 And now, finally, I have space to think to myself again. Whew.
 
-[^moved] More or less, there’s still furniture to buy and a few boxes to unpack.
-[^bidding] We were outbid four times. The first three we were outbid by a solid 10-15% (all-cash, one time!) and the final one was a very strange situation where the seller wanted to know our employers, very much against normal practice. We _suspect_ they were hoping we were Anthropic employees with pre-IPO stock to offer!
+[^moved]: More or less, there’s still furniture to buy and a few boxes to unpack.
+
+[^bidding]: We were outbid four times. The first three we were outbid by a solid 10-15% (all-cash, one time!) and the final one was a very strange situation where the seller wanted to know our employers, very much against normal practice. We _suspect_ they were hoping we were Anthropic employees with pre-IPO stock to offer!
