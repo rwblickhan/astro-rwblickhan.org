@@ -1,6 +1,6 @@
 ---
 title: Films of 2026
-lastUpdatedDate: 2026-12-09
+lastUpdatedDate: 2026-12-13
 ---
 
 ## Movies
@@ -59,6 +59,7 @@ lastUpdatedDate: 2026-12-09
 6. 🔁 *Twin Peaks* Season 1 (1990)
 7. 🔁 *Over the Garden Wall* (2014)
 8. *The Dropout* (2022)
+9. 🔁 *Twin Peaks* Season 2 (1991)
 
 ## Musicals & Plays
 
