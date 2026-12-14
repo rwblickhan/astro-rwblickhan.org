@@ -1,6 +1,6 @@
 ---
 title: Albums of 2026
-lastUpdatedDate: 2026-12-10
+lastUpdatedDate: 2026-12-14
 ---
 
 1. _Blood on the Tracks_, Bob Dylan
@@ -277,6 +277,7 @@ lastUpdatedDate: 2026-12-10
 272. _Whispers_, Jamaica Suk
 273. _wor$t man in america_, Slayyyter
 274. _Trans-Europe Express_, Kraftwerk
+275. _Criminal Minded_, Boogie Down Productions
 
 ## Live Shows
 
