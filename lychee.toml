@@ -4,6 +4,7 @@ exclude = [
   "https://worldcat.org",
   "https://search.worldcat.org",
   "https://thesublemon.tumblr.com",
+  "https://boardgamegeek.com",
 ]
 exclude_path = [
   ".claude/",
