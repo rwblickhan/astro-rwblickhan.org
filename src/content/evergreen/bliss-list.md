@@ -1,7 +1,7 @@
 ---
 title: BLISS List
 description: These are a few of my favorite things
-lastUpdatedDate: 2026-12-02
+lastUpdatedDate: 2026-12-23
 ---
 
 Inspired by Blackbird Spyplane’s iconic [B.L.I.S.S List](https://www.blackbirdspyplane.com/p/beautiful-life-improving-spyplane-staples-guide)[^bliss], here are things I love that I can enthusiastically recommend.
@@ -29,7 +29,8 @@ Inspired by Blackbird Spyplane’s iconic [B.L.I.S.S List](https://www.blackbird
 
 - **Bag:** Peak Design’s [6L City Crescent](https://www.peakdesign.com/products/city-crescent?Size=6L&Color=Black) is the best bag I’ve ever owned. It’s the perfect size — large enough to actually fit things like a water bottle, small enough that it doesn’t feel hefty. The outer shell is made of a nice rain-resistant nylon. It has a bunch of neat features, like the hanging hook (the hook!!). And, best of all, it doesn’t look [incredibly dorky like a backpack](https://rwblickhan.org/newsletters/are-backpacks-just-inherently-dorky/). It’s a bit pricey, but given I use it daily, it’s well worth it.
 - **Earplugs:** Due to my lifelong tinnitus, I’m religious about hearing safety, so I keep a pair of [Loop Switch](https://us.loopearplugs.com/products/switch) on my keychain at all times. They’re perfect for concerts _and_ loud parties, with the ability to switch how much dampening the earplugs provide on the go.
-- **Water bottle:** I love my [20oz Zojirushi](https://store.zojirushi.com/products/smva60). It’s well-insulated, so cold water stays cold, and it has a leakproof lid that can be operated with one hand. I stuff it in my bag (see above) and bring it everywhere I go.
+- **Water bottle:** I love my [20oz Zojirushi](https://store.zojirushi.com/products/smva60). It’s well-insulated — so cold water stays cold — and it has a leakproof lid that can be operated with one hand. I stuff it in my bag (see above) and bring it everywhere I go.
+- **Multitool:** Since I [recently became a homeowner](https://rwblickhan.org/newsletters/heres-to-the-next-seven/), I realized it’s useful to have a basic multitool around to handle simple fixes. Enter the [Leatherman Skeletool CX](https://www.leatherman.com/products/skeletool-cx), which is even more basic than most. It has exactly three tools: a blade (for opening boxes), a multi-bit screwdriver (for assembling furniture and fixing the odd loose screw), and a three-in-one plier (for when things need to be, well, plied). You can also attach a ratchet to make it a “real” ratcheting screwdriver. But, really, that’s all you need day-to-day; you don’t need a million mini scissors in a 15-inch-long Swiss Army knife. I don’t carry it everywhere, but I always have it close to hand at my desk.
 
 ## Board Games
 
