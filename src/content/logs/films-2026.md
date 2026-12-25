@@ -1,6 +1,6 @@
 ---
 title: Films of 2026
-lastUpdatedDate: 2026-12-13
+lastUpdatedDate: 2026-12-25
 ---
 
 ## Movies
@@ -48,6 +48,7 @@ lastUpdatedDate: 2026-12-13
 41. *The Hunger Games: Sunrise on the Reaping* (2026)
 42. *The History of Concrete* (2026)
 43. *Women on the Verge of a Nervous Breakdown* (1988)
+44. 🔁 *Tokyo Godfathers* (2003)
 
 ## TV Shows
 
