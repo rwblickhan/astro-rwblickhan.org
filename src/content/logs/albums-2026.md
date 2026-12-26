@@ -1,6 +1,6 @@
 ---
 title: Albums of 2026
-lastUpdatedDate: 2026-12-22
+lastUpdatedDate: 2026-12-26
 ---
 
 1. _Blood on the Tracks_, Bob Dylan
@@ -283,6 +283,7 @@ lastUpdatedDate: 2026-12-22
 278. _Popstar_, Tinashe
 279. _Wabi Sabi_, Sotomayor
 280. _Odessey and Oracle_, The Zombies
+281. _Love Deluxe_, Sade
 
 ## Live Shows
 
