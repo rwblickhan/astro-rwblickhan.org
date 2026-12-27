@@ -1,6 +1,6 @@
 ---
 title: Albums of 2026
-lastUpdatedDate: 2026-12-26
+lastUpdatedDate: 2026-12-27
 ---
 
 1. _Blood on the Tracks_, Bob Dylan
@@ -284,6 +284,7 @@ lastUpdatedDate: 2026-12-26
 279. _Wabi Sabi_, Sotomayor
 280. _Odessey and Oracle_, The Zombies
 281. _Love Deluxe_, Sade
+282. _Septet_, John Carroll Kirby
 
 ## Live Shows
 
