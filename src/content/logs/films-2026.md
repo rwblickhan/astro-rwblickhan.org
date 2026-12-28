@@ -1,6 +1,6 @@
 ---
 title: Films of 2026
-lastUpdatedDate: 2026-12-25
+lastUpdatedDate: 2026-12-28
 ---
 
 ## Movies
@@ -51,6 +51,7 @@ lastUpdatedDate: 2026-12-25
 44. 🔁 *Tokyo Godfathers* (2003)
 45. 🔁 *Twin Peaks: Fire Walk With Me* (1992)
 46. *Hot Frosty* (2024)
+47. *Dilwale Dulhania Le Jayenge* (1995)
 
 ## TV Shows
 
