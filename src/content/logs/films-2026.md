@@ -1,6 +1,6 @@
 ---
 title: Films of 2026
-lastUpdatedDate: 2026-12-28
+lastUpdatedDate: 2026-12-29
 ---
 
 ## Movies
@@ -52,6 +52,7 @@ lastUpdatedDate: 2026-12-28
 45. 🔁 *Twin Peaks: Fire Walk With Me* (1992)
 46. *Hot Frosty* (2024)
 47. *Dilwale Dulhania Le Jayenge* (1995)
+48. *Obssession* (2025)
 
 ## TV Shows
 
