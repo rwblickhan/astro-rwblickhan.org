@@ -1,14 +1,14 @@
 ---
 title: Biblioteca Personal (aka /canon)
 description: A brief list of my favorite fiction
-lastUpdatedDate: 2026-05-22
+lastUpdatedDate: 2026-12-29
 ---
 
 In honor of Jorge Luis Borges’ [_biblioteca personal_](https://www.openculture.com/2015/03/jorge-luis-borges-personal-library.html), here’s my own list of media that has been deeply influential on me. (Incomplete, but I’ll finish it off later!)
 
 ## The Hitchhiker’s Guide to the Galaxy (Douglas Adams)
 
-What can I say? _H2G2_ is my favorite novel, and I reread it every year for Towel Day. Most of my juvenilia is a faded carbon-copy of Adams, and most of my writing since then has been a long journey to sound less like Adams and more like, well, to be honest, a mixture of Helen deWitt and Robin Sloan. But Adams is the bedrock.
+What can I say? _H2G2_ is my favorite novel, and I reread it every year for Towel Day. Most of my juvenilia is a faded carbon-copy of Adams, and most of my writing since then has been a long journey to sound less like Adams and more like, well, to be honest, a mixture of Helen deWitt and George Eliot and Robin Sloan. But Adams is the bedrock.
 
 Obviously _Hitchhiker’s_ is “effortlessly” funny and deeply engaged with both the day-to-day annoyances of modernity and the deeper, more profound itch of existentialism. It’s a classic of philosophical (or is that mathematical?) literature, with one of the core conceits being an Infinite Improbability Drive produced by calculating the _finite_ improbability of that same device existing.
 
