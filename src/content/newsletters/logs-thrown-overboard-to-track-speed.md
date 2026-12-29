@@ -1,6 +1,6 @@
 ---
 title: Logs Thrown Overboard To Track Speed
-lastUpdatedDate: 2026-05-23
+lastUpdatedDate: 2026-12-29
 publicationDate: 2026-05-22
 season: 8
 ---
@@ -65,7 +65,7 @@ Which is a [lens](https://approximateknowledge.net/inkhaven/2026/04/30/lenses.ht
 
 This week elsewhere on the site:
 
-- I set up an [/about](/about/) page answering some not-actually-frequently-asked questions about myself! That’s the first of a [number of slash pages](/evergreen/slashes/) I’ll be rolling out soon.
+- I set up an [/about](/evergreen/about/) page answering some not-actually-frequently-asked questions about myself! That’s the first of a [number of slash pages](/evergreen/slashes/) I’ll be rolling out soon.
 - I set up [Hammerspoon replacements](/evergreen/technical-tils/#hammerspoon-app-hotkeys) for some of my Raycast hotkeys, which led me to spend a bunch of time messing around with _other_ Hammerspoon hotkeys, which ended up reminding me why I love [automating the personal](/newsletters/automating-the-personal/).
 
 ---

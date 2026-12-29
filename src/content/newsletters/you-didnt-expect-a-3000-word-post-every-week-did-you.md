@@ -1,6 +1,6 @@
 ---
 title: You Didn’t Expect a 3000 Word Post Every Week, Did You?
-lastUpdatedDate: 2026-04-26
+lastUpdatedDate: 2026-12-29
 publicationDate: 2026-03-28
 season: 8
 ---
@@ -15,7 +15,7 @@ Alright, I probably shouldn’t be _too_ excited for my makeshift summer break. 
 
 Of course, the _first_ item on that list is to keep working on _Psyche & Mnemosyne_. I am quietly hoping I’ll have (yet another) draft done by the time I start work again, which is frankly unrealistic, but... I _did_ write my 500 words for the day already 😉
 
-The rest of this newsletter is just a bunch of little updates. What, you didn’t expect a [3,000-word post on the ethics of using Claude Code](/ai/) _every_ week, did you?
+The rest of this newsletter is just a bunch of little updates. What, you didn’t expect a [3,000-word post on the ethics of using Claude Code](/evergreen/ai-policy/) _every_ week, did you?
 
 ---
 

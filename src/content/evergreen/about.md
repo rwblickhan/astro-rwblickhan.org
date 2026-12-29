@@ -14,7 +14,7 @@ Boy, I sure hope so. Otherwise I’m not sure what these fleshy appendages are.
 
 I use em dashes fairly consistently (and, I hope, correctly) because a long time ago I read [_Butterick’s Typography_](https://practicaltypography.com/hyphens-and-dashes.html) and shortly after started using the <kbd>⌥⇧-</kbd> shortcut for em dash. Today the muscle memory is so strong I find it more difficult _not_ to put an em dash when I need to. Also, at least on this website, I’m definitely an [em-dash person that writes to be heard](https://bsky.app/profile/jessicacalarco.com/post/3n4xjuyfgr22m).
 
-You can read more about my usage of ai at [/ai](/ai).
+You can read more about my usage of ai at [/ai](/evergreen/ai-policy/).
 
 **What’s with the lowercase lambdas (λ)?**
 
