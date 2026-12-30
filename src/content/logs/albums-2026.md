@@ -1,6 +1,6 @@
 ---
 title: Albums of 2026
-lastUpdatedDate: 2026-12-29
+lastUpdatedDate: 2026-12-30
 ---
 
 1. _Blood on the Tracks_, Bob Dylan
@@ -286,6 +286,8 @@ lastUpdatedDate: 2026-12-29
 281. _Love Deluxe_, Sade
 282. _Septet_, John Carroll Kirby
 283. _Whitney Houston_, Whitney Houston
+284. _Mama Said Knock You Out_, LL Cool J
+285. _Singles Going Steady_, Buzzcocks
 
 ## Live Shows
 
