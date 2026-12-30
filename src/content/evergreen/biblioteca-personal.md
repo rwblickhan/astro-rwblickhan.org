@@ -99,3 +99,29 @@ So idiosyncratic it’s difficult to recommend, but “Verweile doch, du bist so
 ## The Tempest (Shakespeare)
 
 My favorite Shakespeare, even if I’m not convinced it’s his best. Prospero, Miranda, and Caliban are among my favorite characters in literature.
+
+## The Assault (Harry Mulisch)
+
+A novel I was assigned to read, basically at random, in my German international school’s English lit class. I hated it at first — the stodgy translation doesn’t help — but on a second read I realized it was one of the most profound novels I had ever read. With perfect literary cohesion, it ties together the complicated feelings of the generation that survived World War II and the messy tradeoffs they had to make to survive, with a handful of lines that, as the saying goes, live rent-free in my head.
+
+## Watchmen
+
+Arguably the greatest literary masterpiece of the 20th century. A deconstruction of the superhero genre that is also a stellar example of that genre, while also asking profound questions about the ends justifying the means. _Watchmen_ is frame-perfect, in that _literally every frame_ is somehow tied into the larger themes of the story. As I [once said](https://rwblickhan.org/newsletters/a-supposedly-fun-thing-ill-never-do-again/), “I’m not sure I understand how _Watchmen_ exists, though then again I’m not sure Alan Moore would say he understands either.”
+
+## Arrested Development
+
+Possibly my favorite television show of all time (_Evangelion_ and _Paranoia Agent_ accepted). Almost every episode of the first three seasons has at least one line that’s an all-timer in the comedy hall of fame (“how much could a banana cost, Michael? $9?”). But the best part of _Arrested Development_ isn’t the comedy; it’s the painful mix of love and dysfunction that the Bluth family shows towards each other. _Arrested Development_ is, I sometimes say, a documentary about my extended family.
+
+## Bojack Horseman
+
+The only other show in the running for my favorite television show of all time (_Evangelion_ and _Paranoia Agent_ accepted). I only started to love _Bojack_ when I realized it was an extremely dark drama wearing the skin of a sitcom like a suit — though it is also incredibly funny. The character work is second to none — Bojack and Diane and Mr Peanutbutter are all cartoon caricatures, yet somehow feel like real people — and the later seasons include some of the most audacious animation work ever presented in a mass-market show, thanks to the oversight of the critically underrated Lisa Hanawalt.
+
+Also, I sometimes relate a little _too_ strongly to Mr Peanutbutter.
+
+## <span style="color: rgb(50 95 200)">House</span> of Leaves
+
+An iconic work of metafictional horror that’s a bit difficult to even explain (“it’s a horror novel... but the actual horror novel is actually an academic dissertation on a documentary within the world of the novel... also sometimes you have to hold the book upside down to read it...”). Still, the <span style="color: rgb(50 95 200)">house</span> on Ash Tree Lane has rarely left my mind since I read it.
+
+## Jurassic Park
+
+A childhood favorite, more of my brother than myself, but when you have a younger brother obsessed with dinosaurs, you watch _Jurassic Park_ a lot. An absurdly stacked cast and crew (Steven Spielberg? Sam Neill? Laura Dern? Jeff Goldblum? Samuel L Jackson? BD Wong, who I’m just now realizing is a vastly more decorated actor than I realized?) and careful production elevate what should have been a clumsy B-movie into an iconic masterpiece of the genre. And, yes, even though they’re not very good, I love _The Lost World_ (Julianne Moore?) and _Jurassic Park 3_ (William H Macy?). Just don’t get me started on the God-awful _Jurassic World_ movies...
