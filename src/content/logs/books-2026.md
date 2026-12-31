@@ -1,6 +1,6 @@
 ---
 title: Books of 2026
-lastUpdatedDate: 2026-11-18
+lastUpdatedDate: 2026-12-31
 ---
 
 1. _Arcadia_, Tom Stoppard
@@ -43,6 +43,7 @@ lastUpdatedDate: 2026-11-18
 38. _Beloved_, Toni Morrison
 39. _New Orleans: A Concise History of an Exceptional City_, Charles D. Chamberlain
 40. _Yesteryear_, Caro Claire Burke
+41. _Middlemarch: A Study in Provincial Life_, George Eliot
 
 ## Skimmed / DNF
 
