@@ -1,6 +1,6 @@
 ---
 title: Albums of 2026
-lastUpdatedDate: 2026-12-30
+lastUpdatedDate: 2026-12-31
 ---
 
 1. _Blood on the Tracks_, Bob Dylan
@@ -288,6 +288,7 @@ lastUpdatedDate: 2026-12-30
 283. _Whitney Houston_, Whitney Houston
 284. _Mama Said Knock You Out_, LL Cool J
 285. _Singles Going Steady_, Buzzcocks
+286. _001 EP_, No.006
 
 ## Live Shows
 
