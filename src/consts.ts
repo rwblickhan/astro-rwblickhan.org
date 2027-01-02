@@ -37,6 +37,13 @@ export const SITE_SECTIONS: SiteSection[] = [
 export const sectionDescription = (href: string): string =>
   SITE_SECTIONS.find((s) => s.href === href)!.description;
 
+export const COFFEE_CUPS_PAGE = {
+  title: "Coffee Cups",
+  href: "/evergreen/coffeecups",
+  description: "Celebrating the art of coffee cups",
+  lastUpdatedDate: new Date("2026-12-29"),
+};
+
 export interface CollectionMetadata {
   title: string;
   slug: string;

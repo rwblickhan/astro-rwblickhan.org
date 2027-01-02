@@ -1,12 +1,11 @@
 ---
 import { Image } from "astro:assets";
-import BaseLayout from "../layouts/BaseLayout.astro";
-import FormattedDate from "../components/FormattedDate.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import FormattedDate from "../../components/FormattedDate.astro";
+import PostFooter from "../../components/PostFooter.astro";
+import { COFFEE_CUPS_PAGE } from "../../consts";
 
-const {
-  title = "Coffee Cups",
-  description = "Celebrating the art of coffee cups",
-} = Astro.props;
+const { title, description, lastUpdatedDate } = COFFEE_CUPS_PAGE;
 
 interface Link {
   name: string;
@@ -295,8 +294,20 @@ const cafes: Cafe[] = [
 ];
 ---
 
-<BaseLayout title={title} description={description} width="medium">
-  <h1>Coffee Cups</h1>
+<BaseLayout
+  title={title}
+  description={description}
+  lastUpdatedDate={lastUpdatedDate}
+  width="medium"
+  parentCollection="evergreen"
+  shouldIndex={true}
+>
+  <hgroup>
+    <h1>{title}</h1>
+    <p>
+      <strong>Last updated: <FormattedDate date={lastUpdatedDate} /></strong>
+    </p>
+  </hgroup>
   <p>A celebration of the art of coffee cups.</p>
 
   {
@@ -321,7 +332,7 @@ const cafes: Cafe[] = [
         <div>
           {cups.map((cup) => (
             <Image
-              src={import(`../assets/coffeecups/${cup.file}.jpg`)}
+              src={import(`../../assets/coffeecups/${cup.file}.jpg`)}
               alt={cup.alt}
               title={cup.alt}
               format="webp"
@@ -333,9 +344,14 @@ const cafes: Cafe[] = [
       </>
     ))
   }
+  <PostFooter title={title} parentCollection="evergreen" />
 </BaseLayout>
 
 <style>
+  hgroup p {
+    text-align: center;
+  }
+
   div {
     display: grid;
     gap: 1rem;

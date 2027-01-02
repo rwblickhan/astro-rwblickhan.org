@@ -13,6 +13,8 @@
 # Vanity URLs
 /canon /evergreen/biblioteca-personal 301
 /canon/ /evergreen/biblioteca-personal 301
+/coffeecups /evergreen/coffeecups 301
+/coffeecups/ /evergreen/coffeecups 301
 /colophon /#colophon 301
 /colophon/ /#colophon 301
 /glossary /evergreen/pattern-language 301
