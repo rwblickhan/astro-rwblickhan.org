@@ -41,7 +41,7 @@ export const COFFEE_CUPS_PAGE = {
   title: "Coffee Cups",
   href: "/evergreen/coffeecups",
   description: "Celebrating the art of coffee cups",
-  lastUpdatedDate: new Date("2026-12-29"),
+  lastUpdatedDate: new Date("2027-01-01"),
 };
 
 export interface CollectionMetadata {
